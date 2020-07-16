@@ -20,6 +20,7 @@ Utilidades varias y códigos de Lua que puede ser interesante tener a mano (quiz
 * https://lua-stdlib.github.io/lua-stdlib/
 * https://github.com/airstruck/knife
 * https://tieske.github.io/Penlight/index.html (OOP, comparativa: https://github.com/limadm/lua-oo) (**Enrique**)
+* https://github.com/lorensi/luafuzzy (Lógica Difusa)
 * https://github.com/Yonaba/Algorithm-Implementations (**Pablo**)
 * https://github.com/atrilla/aima (implementación de algunos algoritmos del libro AIMA) (**Pablo**)
 
