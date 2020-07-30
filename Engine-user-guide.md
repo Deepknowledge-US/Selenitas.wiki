@@ -80,7 +80,7 @@ You have two ways of populate an already created collection (Notice that collect
 
 * By using the "create_n" method of collections.
 
-  * ```
+  ```
    People:create_n( 100,  function()
        return {
            [param1] = val_1
