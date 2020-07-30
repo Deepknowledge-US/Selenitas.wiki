@@ -2,7 +2,7 @@
 
 Selenitas is a tool that allows users to define their own models. To do so, it offers a series of structures and methods that try to facilitate this task.
 
-In this guide we will explain how to use each of them.
+In order to offer a more friendly sintax, some
 
 # Start a new proyect
 
