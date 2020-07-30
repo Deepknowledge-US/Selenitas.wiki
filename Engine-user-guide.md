@@ -7,10 +7,13 @@ In this guide we will explain how to use each of them.
 # Start a new proyect
 
 To start a new project you just need to create a new file with ".lua" extension.
+
 If you don't need the graphic engine you can create the file in the "Examples_without_graphical_engine" folder, otherwise you must create a folder with the name of your project inside the "Examples" directory. This new folder must contain a "main.lua" file to define the project.
 
 
 First of all we must import a series of classes that we will use to define the model.
+
+
 
 `local Agents_Collection = require 'Engine.classes.collection_agents'`
 
@@ -18,19 +21,28 @@ First of all we must import a series of classes that we will use to define the m
 `local Links_Collection = require 'Engine.classes.collection_links'`
 
 
-`local Patches_Collection = require 'Engine.classes.collection_patches'`
+`local Patches_Collection = require 'Engine.classes.collection_patches'
 
-This will import the collections that are one of the bases of the tool. The collections are composed of a set of elements and a series of methods to act on them. 
+
+
+This will import the collections that are one of the bases of the tool. 
+
+The collections are composed of a set of elements and a series of methods to act on them. 
 We offer three different types of collections: Agents, Links and Patches.
 
 It is also necessary to import the utilities file, which contains a number of functions that will be needed.
 
+
 `local utl = require 'Engine.utilities'`
+
 
 After that we can call the functions in the file like this:
 
+
 `utl.fd(agent,3)`
+
 `utl.rt(agent,45)`
+
 
 As the functions in this file will be widely used, for convenience we can create local variables that encapsulate these calls:
 
