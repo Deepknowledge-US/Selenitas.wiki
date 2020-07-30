@@ -6,9 +6,9 @@ In this guide we will explain how to use each of them.
 
 # Start a new proyect
 
-To start a new project you just need to create a new file with ".lua" extension.
+To start a new project you just need to create a new file with `.lua` extension.
 
-If you don't need the graphic engine you can create the file in the "Examples_without_graphical_engine" folder, otherwise you must create a folder with the name of your project inside the "Examples" directory. This new folder must contain a "main.lua" file to define the project.
+If you don't need the graphic engine you can create the file in the `Examples_without_graphical_engine` folder, otherwise you must create a folder with the name of your project inside the `Examples` directory. This new folder must contain a `main.lua` file to define the project.
 
 
 First of all we must import a series of classes that we will use to define the model.
@@ -77,7 +77,7 @@ Links  = Links_Collection()
 Grid   = Patches_Collection()
 ```
 
-You have two ways of populate an already created collection (Notice that collection methods must be called using ":"):
+You have two ways of populate an already created collection (Notice that collection methods must be called using "**:**"):
 
 * By using the "create_n" method of collections.
 
