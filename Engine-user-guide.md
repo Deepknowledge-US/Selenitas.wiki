@@ -92,13 +92,15 @@ end)
 
 * By using the "add" method of collections (If you want to add more than one agent you can use a for bucle).
 
-```for i= 1, 100 do
-    `Nodes:add({
+```
+for i= 1, 100 do
+    Nodes:add({
         [param1] = val_1
         [param2] = val_2
         ...
     })
-end```
+end
+```
 
 In file "utilities.lua" we have some methods inspired by NetLogo, and they are necessary to work with collections. It's the case of "ask", a method that applies an anonymous function to all elements in the set passed as the first parameter.
 
@@ -108,7 +110,8 @@ ask(
     function(x)
         x.xcor = 0
     end
-)```
+)
+```
 
 The first parameter is the collection of nodes we created earlier. 
 The second parameter is an anonymous function that sets the parameter xcor of each node to 0.
