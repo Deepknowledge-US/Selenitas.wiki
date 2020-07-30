@@ -5,10 +5,10 @@ Selenitas is a tool that allows users to work with multiagents systems and defin
 
 # Start a new proyect
 
-To start a new project you just need to create a new file with `.lua` extension.
+To start a new project create a new file with `.lua` extension.
 
 At the moment, you can create simulations in both a graphical or non graphical environment.
-If you do not need the graphic engine you can create the file in the `Examples_without_graphical_engine` folder, otherwise you must create a folder with the name of your project inside the `Examples` directory. This new folder must contain a `main.lua` file to define the project.
+If you do not need the graphic engine you can create a new file with `.lua` extension in the `Examples_without_graphical_engine` folder, otherwise (graphical environment needed) you must create a folder with the name of your project inside the `Examples` directory. This new folder must contain a `main.lua` file to define the project.
 
 
 First of all we must import a series of classes that we will use to define the model.
@@ -29,33 +29,26 @@ We offer three different types of collections: Agents, Links and Patches.
 
 
 It is also necessary to import the utilities file, which contains a number of functions that will be needed.
+After that we can call the functions in the file.
 
 
 ```lua
 local utl = require 'Engine.utilities'
-```
 
-
-After that we can call the functions in the file like this:
-
-
-```lua
 utl.fd(agent,3)
 utl.rt(agent,45)
 ```
 
 
-As the functions in this file will be widely used, for convenience we can create local variables that encapsulate these calls:
+As the functions in this file will be widely used, for convenience we can create local variables that encapsulate these calls.
+This allows us to call these variables directly.
 
 ```lua
 local utl = require 'Engine.utilities'
 local fd  = utl.fd
 local rt  = utl.rt
-```
 
-This allows us to call these variables directly:
 
-```lua
 fd(agent,3)
 rt(agent,45)
 ```
@@ -71,6 +64,11 @@ All these imports must be transparent to users in future versions.
 To create a collection just create a variable that calls the needed class:
 
 ```lua
+
+local Patches_Collection = require 'Engine.classes.collection_patches'
+local Agents_Collection  = require 'Engine.classes.collection_agents'
+local Links_Collection   = require 'Engine.classes.collection_links'
+
 People = Agents_Collection()
 Nodes  = Agents_Collection()
 Links  = Links_Collection()
@@ -91,7 +89,7 @@ You have two ways of populate an already created collection:
    end)
    ```
 
-* By using the "add" method of collections (If you want to add more than one agent you can use a for bucle).
+* By using the "add" method of collections.
 
    ```lua
    for i= 1, 100 do
@@ -102,7 +100,7 @@ You have two ways of populate an already created collection:
        })
    end
    ```
-Notice that collection methods must be called using ` : `.
+**Notice that collection methods must be called using ` : `.**
 
 
 
