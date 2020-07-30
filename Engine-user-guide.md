@@ -16,7 +16,7 @@ First of all we must import a series of classes that we will use to define the m
 
 
 `    
-     local Agents_Collection = require 'Engine.classes.collection_agents'
+     local Agents_Collection = require \'Engine.classes.collection_agents\'
 
      local Links_Collection = require 'Engine.classes.collection_links'
 
