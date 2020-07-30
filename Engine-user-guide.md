@@ -94,13 +94,13 @@ You have two ways of populate an already created collection (Notice that collect
 * By using the "add" method of collections (If you want to add more than one agent you can use a for bucle).
 
 ```
-for i= 1, 100 do
-    Nodes:add({
-        [param1] = val_1
-        [param2] = val_2
-        ...
-    })
-end
+   for i= 1, 100 do
+       Nodes:add({
+           [param1] = val_1
+           [param2] = val_2
+           ...
+       })
+   end
 ```
 
 In file "utilities.lua" we have some methods inspired by NetLogo, and they are necessary to work with collections. It's the case of "ask", a method that applies an anonymous function to all elements in the set passed as the first parameter.
