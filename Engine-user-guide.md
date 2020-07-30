@@ -24,23 +24,26 @@ First of all we must import a series of classes that we will use to define the m
 ```
 
 
-This will import the collections that are one of the bases of the tool. 
+This will import the collections, one of the bases of the tool. 
+The collections are composed of a set of elements and a series of methods to act on them.
 
-The collections are composed of a set of elements and a series of methods to act on them. 
+
 We offer three different types of collections: Agents, Links and Patches.
+
 
 It is also necessary to import the utilities file, which contains a number of functions that will be needed.
 
 
-`local utl = require 'Engine.utilities'`
+```local utl = require 'Engine.utilities'```
 
 
 After that we can call the functions in the file like this:
 
 
-`utl.fd(agent,3)`
-
-`utl.rt(agent,45)`
+```
+utl.fd(agent,3)
+utl.rt(agent,45)
+```
 
 
 As the functions in this file will be widely used, for convenience we can create local variables that encapsulate these calls:
