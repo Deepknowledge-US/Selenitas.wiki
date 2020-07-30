@@ -77,7 +77,7 @@ Links  = Links_Collection()
 Grid   = Patches_Collection()
 ```
 
-You have two ways of populate an already created collection (Notice that collection methods must be called using "**:**"):
+You have two ways of populate an already created collection:
 
 * By using the "create_n" method of collections.
 
@@ -102,6 +102,9 @@ You have two ways of populate an already created collection (Notice that collect
        })
    end
    ```
+Notice that collection methods must be called using `**:**`.
+
+
 
 In file "utilities.lua" we have some methods inspired by NetLogo, and they are necessary to work with collections. It's the case of "ask", a method that applies an anonymous function to all elements in the set passed as the first parameter.
 
