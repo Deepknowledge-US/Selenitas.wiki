@@ -13,13 +13,12 @@ If you don't need the graphic engine you can create the file in the "Examples_wi
 
 First of all we must import a series of classes that we will use to define the model.
 
-
-
 ``` 
-local Agents_Collection = require \'Engine.classes.collection_agents\'
-local Links_Collection = require 'Engine.classes.collection_links'
 local Patches_Collection = require 'Engine.classes.collection_patches'
+local Agents_Collection  = require 'Engine.classes.collection_agents'
+local Links_Collection   = require 'Engine.classes.collection_links'
 ```
+
 
 
 This will import the collections, one of the bases of the tool. 
@@ -49,18 +48,20 @@ utl.rt(agent,45)
 As the functions in this file will be widely used, for convenience we can create local variables that encapsulate these calls:
 
 ```
-local fd = utl.fd
-local rt = utl.rt
+local utl = require 'Engine.utilities'
+local fd  = utl.fd
+local rt  = utl.rt
 ```
 
-Now we can call these variables directly:
+This allows us to call these variables directly:
 
 ```
 fd(agent,3)
 rt(agent,45)
 ```
 
-All these imports must be transparent to the user in future versions.
+All these imports must be transparent to users in future versions.
+
 
 
 
