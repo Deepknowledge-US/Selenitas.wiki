@@ -5,8 +5,6 @@ Selenitas is a tool that allows users to work with multiagents systems and defin
 
 # Start a new proyect
 
-To start a new project create a new file with `.lua` extension.
-
 At the moment, you can create simulations in both a graphical or non graphical environment.
 If you do not need the graphic engine you can create a new file with `.lua` extension in the `Examples_without_graphical_engine` folder, otherwise (graphical environment needed) you must create a folder with the name of your project inside the `Examples` directory. This new folder must contain a `main.lua` file to define the project.
 
