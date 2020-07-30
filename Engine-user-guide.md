@@ -12,11 +12,13 @@ If you don't need the graphic engine you can create the file in the "Examples_wi
 
 First of all we must import a series of classes that we will use to define the model.
 
-`local Agents_Collection = require 'Engine.classes.collection_agents'
+`local Agents_Collection = require 'Engine.classes.collection_agents'`
 
-local Links_Collection = require 'Engine.classes.collection_links'
 
-local Patches_Collection = require 'Engine.classes.collection_patches'`
+`local Links_Collection = require 'Engine.classes.collection_links'`
+
+
+`local Patches_Collection = require 'Engine.classes.collection_patches'`
 
 This will import the collections that are one of the bases of the tool. The collections are composed of a set of elements and a series of methods to act on them. 
 We offer three different types of collections: Agents, Links and Patches.
