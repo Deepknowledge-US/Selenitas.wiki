@@ -156,7 +156,7 @@ ask(
 After this call to `ask` function, 3 random nodes with a negative value for param2 will update its value to 0.
 
 
-We can also anidate this calls to `ask`:
+We can also anidate `ask` calls. In this example we are asking all nodes to create a link with each other, generating a complete directed graph:
 
 ```lua
 ask(Nodes, function(agent)
