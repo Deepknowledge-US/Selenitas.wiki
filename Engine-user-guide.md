@@ -1,13 +1,13 @@
 # Introduction
 
-Selenitas is a tool that allows users to define their own models. To do so, it offers a series of structures and methods that try to facilitate this task.
+Selenitas is a tool that allows users to work with multiagents systems and define their own models. To do so, it offers a series of structures and methods that try to facilitate this task.
 
-In order to offer a more friendly sintax, some
 
 # Start a new proyect
 
 To start a new project you just need to create a new file with `.lua` extension.
 
+At the moment, you can create simulations in both a graphical or non graphical environment.
 If you do not need the graphic engine you can create the file in the `Examples_without_graphical_engine` folder, otherwise you must create a folder with the name of your project inside the `Examples` directory. This new folder must contain a `main.lua` file to define the project.
 
 
