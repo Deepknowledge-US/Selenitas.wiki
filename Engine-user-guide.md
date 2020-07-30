@@ -81,49 +81,51 @@ You have two ways of populate an already created collection (Notice that collect
 * By using the "create_n" method of collections.
 
 ```
-People:create_n( 100,  function()  `
-    `return {`
-        `[param1] = val_1`
-        `[param2] = val_2`
-        `...`
-    `}`
-`end)
+People:create_n( 100,  function()
+    return {
+        [param1] = val_1
+        [param2] = val_2
+        ...
+    }
+end)
 ```
 
 * By using the "add" method of collections (If you want to add more than one agent you can use a for bucle).
 
-     `for i= 1, 100 do`
-         `Nodes:add({`
-             `[param1] = val_1`
-             `[param2] = val_2`
-             `...`
-         `})`
-     `end`
+```for i= 1, 100 do
+    `Nodes:add({
+        [param1] = val_1
+        [param2] = val_2
+        ...
+    })
+end```
 
 In file "utilities.lua" we have some methods inspired by NetLogo, and they are necessary to work with collections. It's the case of "ask", a method that applies an anonymous function to all elements in the set passed as the first parameter.
 
-`ask(  `
-    `Nodes, `
-    
-    `function(x)  `
-        `x.xcor = 0    `
-    `end`
-`)`
+```
+ask( 
+    Nodes,    
+    function(x)
+        x.xcor = 0
+    end
+)```
 
 The first parameter is the collection of nodes we created earlier. 
-The second parameter is an anonymous function that sets the parameter xcor of nodes to 0.
+The second parameter is an anonymous function that sets the parameter xcor of each node to 0.
 
 
 As the function "ask" receives a set of elements as the first parameter, we can apply some filtering 
 function if we need:
 
-`ask(  `
-    `Nodes:with( function(x) return x.param2 < 0 end ) , `
+```
+ask(
+    Nodes:with( function(x) return x.param2 < 0 end ) ,
     
-    `function(x)  `
-        `x.param2 = 0    `
-    `end`
-`)`
+    function(x)
+        x.param2 = 0
+    end
+)
+```
 
 The "with" method of the collection receives an anonymous function as a parameter and returns all the agents of the collection
 that satisfy the expression of the function. In this case, all the nodes with a negative value in an hypothetical param2 are returned.
@@ -132,13 +134,15 @@ Maybe we do not need all agents with a negative value in param2, maybe we only n
 function inspired by NetLogo: "n_of". This function receives a set of objects and returns n of them.
 
 
-`ask(  `
-    `n_of( 3, Nodes:with( function(x) return x.param2 < 0 end ) ) , `
+```
+ask(
+    n_of( 3, Nodes:with( function(x) return x.param2 < 0 end ) ) ,
     
-    `function(x)  `
-        `x.param2 = 0    `
-    `end`
-`)`
+    function(x)
+        x.param2 = 0
+    end
+)
+```
 
 
 "n_of" is a function that randomly selects n agents in a set of agents. 
@@ -147,6 +151,7 @@ After this call to "ask" function, 3 random nodes with a negative value for para
 
 We can also anidate this calls to "ask":
 
+```
 ask(Nodes, function(agent)
     ask(Nodes:others(agent), function(another_agent)
         Links:add(
@@ -157,4 +162,4 @@ ask(Nodes, function(agent)
         )
     end)
 end)
-
+```
