@@ -78,7 +78,7 @@ Grid   = Patches_Collection()
 
 You have two ways of populate an already created collection (Notice that collection methods must be called using ":"):
 
-* By using the "create_n" method of collections.
+1. By using the "create_n" method of collections.
 
 ```
 People:create_n( 100,  function()
@@ -90,7 +90,7 @@ People:create_n( 100,  function()
 end)
 ```
 
-* By using the "add" method of collections (If you want to add more than one agent you can use a for bucle).
+2. By using the "add" method of collections (If you want to add more than one agent you can use a for bucle).
 
 ```
 for i= 1, 100 do
