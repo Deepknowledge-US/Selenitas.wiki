@@ -153,10 +153,10 @@ ask(
 
 
 `n_of` is a function that randomly selects n agents in a set of agents. 
-After this call to "ask" function, 3 random nodes with a negative value for param2 will update its value to 0.
+After this call to `ask` function, 3 random nodes with a negative value for param2 will update its value to 0.
 
 
-We can also anidate this calls to "ask":
+We can also anidate this calls to `ask`:
 
 ```lua
 ask(Nodes, function(agent)
