@@ -42,7 +42,7 @@ All these imports must be transparent to the user in future versions.
 Now we are ready to start.
 
 
-## Handling Collections
+# Handling Collections
 
 To create a collection we just need to create a variable that calls the class we need:
 
