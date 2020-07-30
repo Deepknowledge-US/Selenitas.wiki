@@ -62,7 +62,7 @@ rt(agent,45)
 
 All these imports must be transparent to the user in future versions.
 
-Now we are ready to start.
+
 
 
 # Handling Collections
