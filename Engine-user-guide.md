@@ -16,11 +16,9 @@ First of all we must import a series of classes that we will use to define the m
 
 
 ``` 
-     local Agents_Collection = require \'Engine.classes.collection_agents\'
-
-     local Links_Collection = require 'Engine.classes.collection_links'
-
-     local Patches_Collection = require 'Engine.classes.collection_patches'
+local Agents_Collection = require \'Engine.classes.collection_agents\'
+local Links_Collection = require 'Engine.classes.collection_links'
+local Patches_Collection = require 'Engine.classes.collection_patches'
 ```
 
 
@@ -34,7 +32,9 @@ We offer three different types of collections: Agents, Links and Patches.
 It is also necessary to import the utilities file, which contains a number of functions that will be needed.
 
 
-```local utl = require 'Engine.utilities'```
+```
+local utl = require 'Engine.utilities'
+```
 
 
 After that we can call the functions in the file like this:
@@ -48,13 +48,17 @@ utl.rt(agent,45)
 
 As the functions in this file will be widely used, for convenience we can create local variables that encapsulate these calls:
 
-`local fd = utl.fd`
-`local rt = utl.rt`
+```
+local fd = utl.fd
+local rt = utl.rt
+```
 
 Now we can call these variables directly:
 
-`fd(agent,3)`
-`rt(agent,45)`
+```
+fd(agent,3)
+rt(agent,45)
+```
 
 All these imports must be transparent to the user in future versions.
 
@@ -65,22 +69,26 @@ Now we are ready to start.
 
 To create a collection we just need to create a variable that calls the class we need:
 
-`People = Agents_Collection()`
-`Nodes  = Agents_Collection()`
-`Links  = Links_Collection()`
-`Grid   = Patches_Collection()`
+```
+People = Agents_Collection()
+Nodes  = Agents_Collection()
+Links  = Links_Collection()
+Grid   = Patches_Collection()
+```
 
 You have two ways of populate an already created collection (Notice that collection methods must be called using ":"):
 
 * By using the "create_n" method of collections.
 
-     `People:create_n( 100,  function()  `
-         `return {`
-             `[param1] = val_1`
-             `[param2] = val_2`
-             `...`
-         `}`
-     `end)`
+```
+People:create_n( 100,  function()  `
+    `return {`
+        `[param1] = val_1`
+        `[param2] = val_2`
+        `...`
+    `}`
+`end)
+```
 
 * By using the "add" method of collections (If you want to add more than one agent you can use a for bucle).
 
