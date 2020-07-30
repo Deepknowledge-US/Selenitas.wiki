@@ -68,7 +68,7 @@ All these imports must be transparent to users in future versions.
 
 # Handling Collections
 
-To create a collection we just need to create a variable that calls the class we need:
+To create a collection just create a variable that calls the needed class:
 
 ```lua
 People = Agents_Collection()
