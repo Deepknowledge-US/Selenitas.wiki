@@ -102,11 +102,11 @@ You have two ways of populate an already created collection:
        })
    end
    ```
-Notice that collection methods must be called using `**:**`.
+Notice that collection methods must be called using ` : `.
 
 
 
-In file "utilities.lua" we have some methods inspired by NetLogo, and they are necessary to work with collections. It's the case of "ask", a method that applies an anonymous function to all elements in the set passed as the first parameter.
+In file `utilities.lua` we have some methods inspired by NetLogo, and they are necessary to work with collections. It's the case of `ask`, a method that applies an anonymous function to all elements in the set passed as the first parameter.
 
 ```lua
 ask( 
@@ -121,7 +121,7 @@ The first parameter is the collection of nodes we created earlier.
 The second parameter is an anonymous function that sets the parameter xcor of each node to 0.
 
 
-As the function "ask" receives a set of elements as the first parameter, we can apply some filtering 
+As the function `ask` receives a set of elements as the first parameter, we can apply some filtering 
 function if we need:
 
 ```lua
@@ -134,11 +134,11 @@ ask(
 )
 ```
 
-The "with" method of the collection receives an anonymous function as a parameter and returns all the agents of the collection
+The `with` method of the collection receives an anonymous function as a parameter and returns all the agents of the collection
 that satisfy the expression of the function. In this case, all the nodes with a negative value in an hypothetical param2 are returned.
 
 Maybe we do not need all agents with a negative value in param2, maybe we only need a few of them, in this case we can use another
-function inspired by NetLogo: "n_of". This function receives a set of objects and returns n of them.
+function inspired by NetLogo: `n_of`. This function receives a set of objects and returns n of them.
 
 
 ```lua
@@ -152,7 +152,7 @@ ask(
 ```
 
 
-"n_of" is a function that randomly selects n agents in a set of agents. 
+`n_of` is a function that randomly selects n agents in a set of agents. 
 After this call to "ask" function, 3 random nodes with a negative value for param2 will update its value to 0.
 
 
