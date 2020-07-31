@@ -14,12 +14,11 @@ This `.lua` file should contain 4 main parts:
     * Some imports are needed to work with collections (keep reading for more information).
 * **Custom functions** block.
     * After the imports, users must write their functions if needed.
-    * By now, it is necessary that at this point the user creates an instance of class `Params`. This instance will contain parameters that will be used in the simulation, besides allowing the user to create his own input parameters for the system (you can find an example a few lines below).
+    * By now, it is necessary that at this point the user creates an instance of class `Params`. This instance will contain parameters that will be used in the simulation, besides allowing the user to create his own input parameters for the system (You can find an example a few lines below).
 * **Setup** block.
     * In the setup block, users must define the initial configuration of the system. Normally, this is the place where the collections to be worked on and their appearance should be defined. This function is executed once at the beginning of the simulation.
 * **Run** block
     * The run block is where we tell agents what to do in each iteration. It is executing until the number of iteration equals ticks (defined by the user in the `Params` class instance)
-
 
 ### Imports
 
@@ -53,7 +52,7 @@ utl.rt(agent,45)
 
 
 As the functions in this file will be widely used, for convenience we propouse to create local variables that encapsulate these calls.
-This allows us to call these variables directly.
+This allows to call these variables directly. For example:
 
 ```lua
 local utl = require 'Engine.utilities'
@@ -93,7 +92,7 @@ TODO
 
 # Handling Collections
 
-To create a collection just create a variable that calls the needed class:
+To create a collection just create a variable that calls the corresponding class:
 
 ```lua
 
@@ -107,7 +106,7 @@ Links  = Links_Collection()
 Grid   = Patches_Collection()
 ```
 
-You have two ways of populate an already created collection:
+After this step, all the declared collections can make use of the associated methods to manage the agents it contains. But, for now, they're empty collections. There are two ways to populate an existing collection:
 
 * By using the "create_n" method of collections.
 
@@ -132,11 +131,10 @@ You have two ways of populate an already created collection:
        })
    end
    ```
-**Notice that collection methods must be called using ` : `.**
+**Important: Note that the collection methods must be called using ` : `. This is something that we inherit from the Lua language.**
 
 
-
-In file `utilities.lua` we have some methods inspired by NetLogo, and they are necessary to work with collections. It's the case of `ask`, a method that applies an anonymous function to all elements in the set passed as the first parameter.
+In the file `utilities.lua` we can find some basic methods inspired by NetLogo, they greatly facilitate working  with agent collections. Probably, the most important is `ask`, a method that allows to execute the same procedure (by means of an anonymous function) on all the elements in the collection:
 
 ```lua
 ask( 
@@ -146,13 +144,11 @@ ask(
     end
 )
 ```
+The first parameter is the collection of nodes that will execute the procedure. The second parameter is an anonymous function that represents the procedure to be executed. In this case, all the agents from `Nodes` will set their parameter `xcor` to `0`.
 
-The first parameter is the collection of nodes we created earlier. 
-The second parameter is an anonymous function that sets the parameter xcor of each node to 0 in this example.
+In combination with `ask`, and in order to act on sub-collections of agents, we can apply some filtering 
+function through the `with` method:
 
-
-As the function `ask` receives a set of elements as the first parameter, we can apply some filtering 
-function if we need it:
 
 ```lua
 ask(
@@ -163,12 +159,9 @@ ask(
     end
 )
 ```
+This method receives an anonymous function as a parameter (in fact, a *predicate*, as it must return boolean values) and returns all the agents of the collection that satisfy it. For example, in previous case it returns all the nodes with a negative value in `param2`.
 
-The `with` method of the collection receives an anonymous function as a parameter and returns all the agents of the collection
-that satisfy the expression of the function. In this case, all the nodes with a negative value in an hypothetical param2 are returned.
-
-Maybe we do not need all agents with a negative value in param2, maybe we only need a few of them, in this case we can use another
-function inspired by NetLogo: `n_of`. This function receives a set of objects and returns n of them.
+If we do not need all the agents from a collection but only a few of them, we can use another function inspired from NetLogo: `n_of`. This function receives a set of objects and returns `n` of them:
 
 
 ```lua
@@ -181,12 +174,11 @@ ask(
 )
 ```
 
-
-`n_of` is a function that randomly selects n agents in a set of agents. 
-After this call to `ask` function, 3 random nodes with a negative value for param2 will update its value to 0.
+`n_of` randomly selects `n` (this value is passed as first parameter) agents from the collection. In previous example, 3 random nodes with a negative value for `param2` will update its value to `0`.
 
 
-We can also anidate `ask` calls. In this example we are asking all nodes to create a link with each other, generating a complete directed graph:
+We can also nest `ask` calls. In this example we are asking all nodes to create a link with each other, generating a complete directed graph:
+
 
 ```lua
 ask(Nodes, function(agent)
