@@ -83,6 +83,13 @@ Config = Params({
 This five parameters are essential at the moment, since some functions use them to work.
 If you need more parameters to work, you can create your custom Params instance, or adding a new param to an already created instance: `Config.`
 
+### Setup fase
+
+TODO
+
+### Run fase
+
+TODO
 
 # Handling Collections
 
@@ -211,7 +218,9 @@ local rt            = utils.rt
 local fd_grid       = utils.fd_grid
 local create_patches= utils.create_patches
 
--- After the imports, we create an instance of Params. After that, we define our custom functions
+
+-- After the imports, we create an instance of Params and define our custom functions and variables if need it.
+
 Config = Params({
     ['start'] = true,
     ['go']    = true,
@@ -223,12 +232,15 @@ Config = Params({
 
 
 -- This function applies to an agent a random turn in clock direction, then the agent advance a number of units equals to Config.stride
+
 local function wander(agent)
     rt(agent, math.random(360))
     fd_grid(agent, Config.stride)
 end
 
+
 -- Agents has an "age" parameter to simulate its age, this function increment in 1 its value and kills the agent when it reach 51 years
+
 local function grow_old(agent)
     agent.age = agent.age + 1
     if agent.age > 50 then
@@ -236,7 +248,9 @@ local function grow_old(agent)
     end
 end
 
+
 -- Only pink agents are capable of cloning themselves. Cloned agents only have a 10% chance of being pink.
+
 local function reproduce(agent)
     if agent.color == 'pink' and math.random(5) == 1 then
         Agents:clone_n_act(1,agent, function(x)
@@ -252,6 +266,7 @@ setup(function()
     -- "create_patches" encapsulates the creation of the patches collection.
     Patches = create_patches(Config.xsize, Config.ysize)
 
+
     -- Create and populate a collection with 3 agents. Each agent will have the parameters specified in the table (and the parameters obteined just for be an Agent instance)
 
     Agents = Agents_Collection()
@@ -265,7 +280,9 @@ setup(function()
         }
     end)
 
+
     -- All agents will advance in its faced direction a number of units equals to Config.stride 
+
     ask(Agents, function(agent)
         fd_grid(agent,Config.stride)
     end)
@@ -276,6 +293,7 @@ end)
 run(function()
 
     -- A stop condition. We stop when the number of ticks is reached or when there are no agents alive
+
     if Agents.size == 0 or T == Config.ticks then
         Config.go = false
         for k,v in ipairs(histogram)do
