@@ -9,7 +9,19 @@ At the moment, you can create simulations in both a graphical or non graphical e
 If you do not need the graphic engine you can create a new file with `.lua` extension in the `Examples_without_graphical_engine` folder, otherwise (graphical environment needed) you must create a folder with the name of your project inside the `Examples` directory. This new folder must contain a `main.lua` file to define the project.
 
 
-First of all we must import a series of classes that we will use to define the model.
+This `.lua` file should contain 4 main parts:
+* **Imports** block.
+    * Some imports are needed to work with collections (keep reading for more information).
+* **Custom functions** block.
+    * After the imports, users must write their functions if needed.
+    * By now, it is necessary that at this point the user creates an instance of class `Params`. This instance will contain parameters that will be used in the simulation, besides allowing the user to create his own input parameters for the system (You can find an example a few lines below).
+* **Setup** block.
+    * In the setup block, users must define the initial configuration of the system. Normally, this is the place where the collections to be worked on and their appearance should be defined. This function is executed once at the beginning of the simulation.
+* **Run** block
+    * The run block is where we tell agents what to do in each iteration. It is executing until the number of iteration equals ticks (defined by the user in the `Params` class instance)
+
+
+Let's start by importing a series of classes that we will use to define the model.
 
 ```lua
 local Patches_Collection = require 'Engine.classes.collection_patches'
@@ -26,8 +38,8 @@ The collections are composed of a set of elements and a series of methods to act
 We offer three different types of collections: Agents, Links and Patches.
 
 
-It is also necessary to import the utilities file, which contains a number of functions that will be needed.
-After that we can call the functions in the file.
+It is also necessary to import the utilities file, which contains some functions that will be needed.
+After that, we can call the functions in the file.
 
 
 ```lua
