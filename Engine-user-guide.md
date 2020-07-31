@@ -17,14 +17,12 @@ local Agents_Collection  = require 'Engine.classes.collection_agents'
 local Links_Collection   = require 'Engine.classes.collection_links'
 ```
 
+This will import the required methods to manage **collections**, one of the bases of the tool. 
+The collections are composed of a set of elements and a series of methods to act on them. Currently, we offer three different types of collections: 
 
-
-This will import the collections, one of the bases of the tool. 
-The collections are composed of a set of elements and a series of methods to act on them.
-
-
-We offer three different types of collections: Agents, Links and Patches.
-
+* _Agents_: agents that can move around the world.
+* _Links_: agents that connect two of the other agents.
+* _Patches_: agents that cannot move and provide an underlying topology for the other agents (a discrete division of the geometry and how the different units are interconnected).
 
 It is also necessary to import the utilities file, which contains a number of functions that will be needed.
 After that we can call the functions in the file.
@@ -37,15 +35,13 @@ utl.fd(agent,3)
 utl.rt(agent,45)
 ```
 
-
 As the functions in this file will be widely used, for convenience we can create local variables that encapsulate these calls.
-This allows us to call these variables directly.
+This allows to call these variables directly. For example:
 
 ```lua
 local utl = require 'Engine.utilities'
 local fd  = utl.fd
 local rt  = utl.rt
-
 
 fd(agent,3)
 rt(agent,45)
@@ -53,16 +49,11 @@ rt(agent,45)
 
 All these imports must be transparent to users in future versions.
 
-
-
-
-
 # Handling Collections
 
-To create a collection just create a variable that calls the needed class:
+To create a collection just create a variable that calls the corresponding class:
 
 ```lua
-
 local Patches_Collection = require 'Engine.classes.collection_patches'
 local Agents_Collection  = require 'Engine.classes.collection_agents'
 local Links_Collection   = require 'Engine.classes.collection_links'
@@ -73,9 +64,9 @@ Links  = Links_Collection()
 Grid   = Patches_Collection()
 ```
 
-You have two ways of populate an already created collection:
+After this step, all the declared collections can make use of the associated methods to manage the agents it contains. But, for now, they're empty collections. There are two ways to populate an existing collection:
 
-* By using the "create_n" method of collections.
+* By using the `create_n` method of the collections:
 
   ```lua
    People:create_n( 100,  function()
@@ -85,9 +76,9 @@ You have two ways of populate an already created collection:
            ...
        }
    end)
-   ```
+  ```
 
-* By using the "add" method of collections.
+* By using the `add` method of collections:
 
    ```lua
    for i= 1, 100 do
@@ -98,11 +89,9 @@ You have two ways of populate an already created collection:
        })
    end
    ```
-**Notice that collection methods must be called using ` : `.**
+**Important: Note that the collection methods must be called using ` : `. This is something that we inherit from the Lua language.**
 
-
-
-In file `utilities.lua` we have some methods inspired by NetLogo, and they are necessary to work with collections. It's the case of `ask`, a method that applies an anonymous function to all elements in the set passed as the first parameter.
+In the file `utilities.lua` we can find some basic methods inspired by NetLogo, they greatly facilitate working  with agent collections. Probably, the most important is `ask`, a method that allows to execute the same procedure (by means of an anonymous function) on all the elements in the collection:
 
 ```lua
 ask( 
@@ -113,12 +102,10 @@ ask(
 )
 ```
 
-The first parameter is the collection of nodes we created earlier. 
-The second parameter is an anonymous function that sets the parameter xcor of each node to 0.
+The first parameter is the collection of nodes that will execute the procedure. The second parameter is an anonymous function that represents the procedure to be executed. In this case, all the agents from `Nodes` will set their parameter `xcor` to `0`.
 
-
-As the function `ask` receives a set of elements as the first parameter, we can apply some filtering 
-function if we need:
+In combination with `ask`, and in order to act on sub-collections of agents, we can apply some filtering 
+function through the `with` method:
 
 ```lua
 ask(
@@ -130,11 +117,11 @@ ask(
 )
 ```
 
-The `with` method of the collection receives an anonymous function as a parameter and returns all the agents of the collection
-that satisfy the expression of the function. In this case, all the nodes with a negative value in an hypothetical param2 are returned.
+This method receives an anonymous function as a parameter (in fact, a *predicate*, as it must return boolean values) and returns all the agents of the collection
+that satisfy it. For example, in previous case it returns all the nodes with a negative value in `param2`.
 
-Maybe we do not need all agents with a negative value in param2, maybe we only need a few of them, in this case we can use another
-function inspired by NetLogo: `n_of`. This function receives a set of objects and returns n of them.
+If we do not need all the agents from a collection but only a few of them, we can use another
+function inspired from NetLogo: `n_of`. This function receives a set of objects and returns `n` of them:
 
 
 ```lua
@@ -147,12 +134,10 @@ ask(
 )
 ```
 
-
-`n_of` is a function that randomly selects n agents in a set of agents. 
-After this call to `ask` function, 3 random nodes with a negative value for param2 will update its value to 0.
+`n_of` randomly selects `n` (this value is passed as first parameter) agents from the collection. In previous example, 3 random nodes with a negative value for `param2` will update its value to `0`.
 
 
-We can also anidate `ask` calls. In this example we are asking all nodes to create a link with each other, generating a complete directed graph:
+We can also nest `ask` calls. In this example we are asking all nodes to create a link with each other, generating a complete directed graph:
 
 ```lua
 ask(Nodes, function(agent)
