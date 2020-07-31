@@ -20,7 +20,6 @@ This `.lua` file should contain 4 main parts:
 * **Run** block
     * The run block is where we tell agents what to do in each iteration. It is executing until the number of iteration equals ticks (defined by the user in the `Params` class instance)
 
-
 Let's start by importing a series of classes that we will use to define the model.
 
 ```lua
@@ -114,7 +113,7 @@ ask(
 )
 ```
 
-The first parameter is the collection of nodes that will execute the procedure. The second parameter is an anonymous function that represents the procedure to be executed. In this case, all the agents from `Nodes` will set their parameter `xcor` to `0`.
+The first parameter is the collection of nodes that will execute the procedure. The second parameter is an anonymous function that represents the procedure to be executed. In this case, all the agents from `Nodes` will set their parameter `xcor` to `0`.
 
 In combination with `ask`, and in order to act on sub-collections of agents, we can apply some filtering 
 function through the `with` method:
