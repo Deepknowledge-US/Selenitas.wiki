@@ -198,12 +198,10 @@ We can also nest `ask` calls. In this example we are asking all nodes to create 
 ```lua
 ask(Nodes, function(agent)
     ask(Nodes:others(agent), function(another_agent)
-        Links:add(
-            return {
+        Links:add({
                 ['end1'] = agent,
                 ['end2'] = another_agent
-            }
-        )
+        })
     end)
 end)
 ```
