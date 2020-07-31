@@ -81,6 +81,11 @@ Config = Params({
 ```
 This five parameters are essential at the moment, since some functions use them to work.
 If you need more parameters to work, you can create your custom Params instance, or adding a new param to an already created instance: `Config.`
+Once created the instance of params, we can use it to create new elements in the interface (only in a graphical environment). In the next example we are creating a slider named 'a_prob' with valid values in range 0,1, a step of 0.1 and a current value of 0.5:
+
+```lua
+Config:create_slider('a_prob', 0, 1, 0.1, 0.5)
+```
 
 ### Setup fase
 
