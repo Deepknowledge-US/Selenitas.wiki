@@ -34,7 +34,10 @@ local Links_Collection   = require 'Engine.classes.collection_links'
 
 
 This will import the collections, one of the bases of the tool. 
-The collections are composed of a set of elements and a series of methods to act on them. At the moment we offer three different types of collections: Agents, Links and Patches.
+The collections are composed of a set of elements and a series of methods to act on them. At the moment we offer three different types of collections:
+* _Agents_: agents that can move around the world.
+* _Links_: agents that connect two of the other agents.
+* _Patches_: agents that cannot move and provide an underlying topology for the other agents (a discrete division of the geometry and how the different units are interconnected).
 
 
 It is also necessary to import the utilities file, which contains some functions that will be needed.
