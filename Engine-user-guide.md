@@ -222,32 +222,6 @@ Config = Params({
 })
 
 
--- Representation of the world in a non graphical environment. It prints the patches labels which contains the number of agents in the patch
-local function print_current_config()
-
-    print('\n========= tick: '.. T ..' =========')
-    -- Reset the labels of the patches
-    ask(Patches, function(patch)
-        patch.label = 0
-    end)
-    
-    -- Each agent increments in 1 the value of the patch in its position.
-    ask(Agents, function(agent)
-        local target_link = Patches.agents[agent.xcor .. ',' .. agent.ycor]
-        target_link.label = target_link.label + 1
-    end)
-
-    for i=Config.ysize,1,-1 do
-        local line = ""
-        for j = 1,Config.xsize do
-            line = line .. Patches.agents[j..','..i].label .. ','
-        end
-        print(line)
-    end
-    print('=============================\n')
-end
-
-
 -- This function applies to an agent a random turn in clock direction, then the agent advance a number of units equals to Config.stride
 local function wander(agent)
     rt(agent, math.random(360))
@@ -275,13 +249,12 @@ end
 
 setup(function()
 
-    -- "create_patches" encapsulates the creation of the patches collection
+    -- "create_patches" encapsulates the creation of the patches collection.
     Patches = create_patches(Config.xsize, Config.ysize)
 
-    -- Create a collection of agents
-    Agents = Agents_Collection()
+    -- Create and populate a collection with 3 agents. Each agent will have the parameters specified in the table (and the parameters obteined just for be an Agent instance)
 
-    -- Populate the collection with 3 agents. Each agent will have the parameters specified in the table (and the parameters obteined just for be an Agent instance)
+    Agents = Agents_Collection()
     Agents:create_n( 3, function()
         return {
             ['xcor']    = math.random(Config.xsize),
@@ -292,7 +265,7 @@ setup(function()
         }
     end)
 
-    -- All agents will advance 3 units in the faced direction
+    -- All agents will advance in its faced direction a number of units equals to Config.stride 
     ask(Agents, function(agent)
         fd_grid(agent,Config.stride)
     end)
@@ -316,8 +289,6 @@ run(function()
         grow_old(agent)
         reproduce(agent)
     end)
-
-    print_current_config()
 
 end)
 
