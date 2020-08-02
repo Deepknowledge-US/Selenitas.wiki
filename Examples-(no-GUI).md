@@ -56,8 +56,8 @@ setup(function()
     -- "create_patches" encapsulates the creation of the patches collection.
     Patches = create_patches(Config.xsize, Config.ysize)
 
-    -- Create and populate a collection with 3 agents. Each agent will have the parameters specified in the table
-    -- (and the parameters obteined just for be an Agent instance)
+    -- Create and populate a collection with 3 agents. Each agent will have the parameters specified in the
+    -- table (and the parameters obteined just for be an Agent instance)
 
     Agents = Agents_Collection()
     Agents:create_n( 3, function()
