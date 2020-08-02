@@ -1,16 +1,15 @@
 In this example we are going to init the simulation with 3 agents in the virtual environment. The color of an agent determines if it has the capability to clone itself (pink for those how are capable) In each iteration the agents move randomly, increment its age in 1 and if they are too old they die. There is also a chance to clone itself in each iteration (only for pink agents)
 
 ```lua
-local Agents_Collection= require 'Engine.classes.class_collection_agents'
-local Params        = require 'Engine.classes.class_params'
-local utils         = require 'Engine.utilities'
-local ask           = utils.ask
-local setup         = utils.setup
-local run           = utils.run
-local rt            = utils.rt
-local fd_grid       = utils.fd_grid
-local create_patches= utils.create_patches
-
+local Agents_Collection = require 'Engine.classes.class_collection_agents'
+local Params            = require 'Engine.classes.class_params'
+local utils             = require 'Engine.utilities'
+local ask               = utils.ask
+local setup             = utils.setup
+local run               = utils.run
+local rt                = utils.rt
+local fd_grid           = utils.fd_grid
+local create_patches    = utils.create_patches
 
 -- After the imports, we create an instance of Params and define our custom functions and variables if need it.
 
