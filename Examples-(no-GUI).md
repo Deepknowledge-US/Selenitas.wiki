@@ -22,14 +22,16 @@ Config = Params({
     ['stride']= 3
 })
 
--- This function applies to an agent a random turn in clock direction, then the agent advance a number of units equals to Config.stride
+-- This function applies to an agent a random turn in clock direction, then the agent advance a number of units 
+-- equals to Config.stride
 
 local function wander(agent)
     rt(agent, math.random(360))
     fd_grid(agent, Config.stride)
 end
 
--- Agents has an "age" parameter to simulate its age, this function increment in 1 its value and kills the agent when it reach 51 years
+-- Agents has an "age" parameter to simulate its age, this function increment in 1 its value and kills the agent 
+-- when it reach 51 years
 
 local function grow_old(agent)
     agent.age = agent.age + 1
@@ -54,7 +56,8 @@ setup(function()
     -- "create_patches" encapsulates the creation of the patches collection.
     Patches = create_patches(Config.xsize, Config.ysize)
 
-    -- Create and populate a collection with 3 agents. Each agent will have the parameters specified in the table (and the parameters obteined just for be an Agent instance)
+    -- Create and populate a collection with 3 agents. Each agent will have the parameters specified in the table
+    -- (and the parameters obteined just for be an Agent instance)
 
     Agents = Agents_Collection()
     Agents:create_n( 3, function()
