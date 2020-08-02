@@ -1,5 +1,3 @@
-# Full example of a main file
-
 In this example we are going to init the simulation with 3 agents in the virtual environment. The color of an agent determines if it has the capability to clone itself (pink for those how are capable) In each iteration the agents move randomly, increment its age in 1 and if they are too old they die. There is also a chance to clone itself in each iteration (only for pink agents)
 
 ```lua
