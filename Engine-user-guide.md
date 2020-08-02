@@ -16,7 +16,7 @@ This `.lua` file should contain 4 main parts:
     * After the imports, users must write their functions if needed.
     * By now, it is necessary that at this point the user creates an instance of class `Params`. This instance will contain parameters that will be used in the simulation, besides allowing the user to create his own input parameters for the system (You can find an example a few lines below).
 * **Setup** block.
-    * In the setup block, users must define the initial configuration of the system. Normally, this is the place where the collections to be worked on and their appearance should be defined. This function is executed once at the beginning of the simulation.
+    * In the setup block, users must define the initial configuration of the system. This is usually the place where the collections to be worked on and their appearance should be defined. This function is executed once at the beginning of the simulation.
 * **Run** block
     * The run block is where we tell agents what to do in each iteration. It is executing until the number of iteration equals ticks (defined by the user in the `Params` class instance)
 
