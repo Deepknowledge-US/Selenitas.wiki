@@ -1,14 +1,14 @@
 [[About]]
 
 Engine:
-* [User Guide](Engine_user_guide)
-* [[API]]
-* [[Examples]]
+* [[Engine User Guide]]
+* [[Engine API]]
+* [[Examples (no GUI)]]
 
-Graphical Interface:
-* [[USer Guide]]
-* [[API]]
-* [[Examples]]
+Graphical User Interface (GUI):
+* [[GUI User Guide]]
+* [[GUI API]]
+* [[Examples (with GUI)]]
 
 Related Content:
 * [[Some interesting resources]]
