@@ -51,7 +51,7 @@ utl.rt(agent,45)
 ```
 
 
-As the functions in this file will be widely used, for convenience we propouse to create local variables that encapsulate these calls.
+As the functions in this file will be widely used, for convenience we propose to create local variables that encapsulate these calls.
 This allows to call these variables directly. For example:
 
 ```lua
@@ -67,8 +67,8 @@ rt(agent,45)
 All these imports must be transparent to users in future versions.
 
 
-### Custom functions and intial params of the world
-The recommended action at this point (after imports) is to create a params class instance. This instance allows users to specify the dimensions of the space in the simulation or to create new sliders or entries in the GUI (the latter only for a graphical environment).
+### Custom functions and initial parameters of the world
+The recommended action at this point (after imports) is to create a `Params` class instance. This instance allows users to specify the dimensions of the space in the simulation or to create new sliders or entries in the GUI (the latter only for a graphical environment).
 
 ```lua
 Config = Params({
@@ -80,13 +80,13 @@ Config = Params({
 })
 ```
 This five parameters are essential at the moment, since some functions use them to work.
-If you need more parameters to work, you can create your custom `Params` instance, or adding a new param to an already created instance: 
+If you need more parameters to work, you can create your custom `Params` instance, or adding a new parameter to an already created instance: 
 
 ```lua
 Config.new_param = 'some_value'
 ```
 
-It is also posible to create new elements in the interface (only in a graphical environment). In the next example we are creating a slider named `'a_prob'` with valid values in range `[0,1]` , a step of `0.1` and a current value of `0.5`:
+It is also possible to create new elements in the interface (only in a graphical environment). In the next example we are creating a slider named `'a_prob'` with valid values in range `[0,1]` , a step of `0.1` and a current value of `0.5`:
 
 ```lua
 
@@ -94,13 +94,14 @@ Config:create_slider('a_prob', 0, 1, 0.1, 0.5)
 
 ```
 
-**Important: Notice the diference betwen create a new param and to call a function to create new elements.**
-In the first case we are using `.` , in the second case we need to use `:`. This is inhereted from lua lenguaje.
+**Important**: Note the difference between **creating a new parameter and calling a function to create new elements** in the graphical interface.
+In the first case we are using `.` , in the second case we need to use `:`. This is inherited from lua lenguage.
 
 ### Setup fase
 
 
 The setup block is defined by the `setup` function, being this the place where we must create the collections we are going to work with. This function is executed once at the beginning of the simulation and is in charge of generating the initial configuration of the system. The only entry it receives is an anonymous function that users must define according to their needs:
+
 ```lua 
 setup(function()
 
@@ -116,11 +117,32 @@ end)
 
 ### Run fase
 
-TODO
+As it happened with the setup function, the run function receives as only parameter an anonymous function where we should define the behaviour of the agents during each one of the iterations.
+The general stop condition of this method is fulfilled when the number of iterations has reached the number defined in Config.ticks (assuming that we have called _Config_ to our instance of the class `Params`).
+
+If necessary, users can set their custom stop conditions at this point.
+
+To stop the execution of this loop, it will be enough to give a value of false to the `go` parameter of our instance of the `Params` class:
+
+```lua
+run(function()
+
+    if Agents.size == 0 then
+        Config.go = false
+        return
+    end
+    
+    ask( one_of(Agents), function(x) 
+        Agents:kill(agent) 
+    end)
+
+end)
+```
+
+**important** : The functions used in `run` **must have been defined previously** (hence we recommend to do this after the imports), if we try to call in `run` a function that we have defined later, this will result in an error.
 
 
-
-### Collection types
+# Collection types
 
 TODO
 
@@ -165,7 +187,7 @@ After this step, all the declared collections can make use of the associated met
        })
    end
    ```
-**Important: Note that the collection methods must be called using ` : `. This is something that we inherit from the Lua language.**
+**Important **: Note that the **collection methods must be called using ` : `**. This is something that we inherit from the Lua language.
 
 
 In the file `utilities.lua` we can find some basic methods inspired by NetLogo, they greatly facilitate working  with agent collections. Probably, the most important is `ask`, a method that allows to execute the same procedure (by means of an anonymous function) on all the elements in the collection:
