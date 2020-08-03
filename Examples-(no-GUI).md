@@ -51,6 +51,9 @@ local function reproduce(agent)
     end
 end
 
+-- A list "iteration:number of agents" to be shown when simulation ends.
+local histogram = {}
+
 setup(function()
 
     -- "create_patches" encapsulates the creation of the patches collection.
@@ -80,9 +83,9 @@ end)
 
 run(function()
 
-    -- A stop condition. We stop when the number of ticks is reached or when there are no agents alive
+    -- A custom stop condition. We stop when there are no agents alive (The system wil automatically stops when the number of ticks is reached, so we do not have to specify it).
 
-    if Agents.size == 0 or T == Config.ticks then
+    if Agents.size == 0 then
         Config.go = false
         for k,v in ipairs(histogram)do
             print('t: '..k,' n: '..v)
@@ -95,6 +98,8 @@ run(function()
         grow_old(agent)
         reproduce(agent)
     end)
+
+    table.insert(histogram, Agents.size)
 
 end)
 
