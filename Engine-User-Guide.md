@@ -142,7 +142,80 @@ end)
 **important** : The functions used in `run` **must have been defined previously** (hence we recommend to do this after the imports), if we try to call in `run` a function that we have defined later, this will result in an error.
 
 
-# Collection types
+# Collections and its types
+
+### About Collections
+At the moment, a collection is composed of three main parameters:
+* An "id:object" table named `agents` that is used to quickly access the elements of a collection. 
+* A "position:id" list named `order` that is used to establish the order of the elements of a collection in each iteration, as well as for certain checks. Note: It is possible that this table will disappear in future versions of the tool.
+* A numerical value named `size` that represents the number of items present in the collection.
+
+When we create a collection (Agents1 in this example) we have a structure that looks like this:
+
+```
+Agents1 = {
+    agents = {},
+    order = {},
+    size = 0
+}
+```
+
+The correct way to add an item to a collection is by using the `add` method of collections. This method updates the corresponding tables and will increase the `size` value of the collection.
+
+```lua
+Agents1:add(
+    {
+        [id] = "some_id"
+    }
+)
+```
+
+It is also possible to use the `create_n` method. See "Handling Collections" section for more info.
+
+
+**Caution**: It is not advisable to add new elements to a collection using `Agents1["some_id"] = new_agent` and we should not try to add them to the `agents` table using `agents1.agents["some_id"]`, because although the element will be included in the `agents` table it will not be registered in the `order` list and the number of elements in the table will not be updated, which can cause a strange behaviour.
+
+
+### About agents
+
+The agents of which the collections are composed, are abstract entities with which we will try to imitate the components (real or virtual) of the system we are trying to simulate. We are considering three types of abstract entities:
+* `agents`:
+    * Used when creating an instance of Agents_Collection. When adding agents to an existing collection, we can specify the parameters that these agents will have (valid for any collection), however there are a series of properties that are given by default and that will be overwritten in case the user specifies it. In the following example we can see the aspect of a collection to which we have added an element without attributes:
+
+```lua
+
+Agents1 = Collection_Agents()
+Agents1:add({})
+
+--[[ 
+
+This results in:
+Agents1 = {
+   agents = {
+       1 = {
+           id = 1,              -- Agents will have an id.
+           xcor = 0,            -- Defines the position of the agent in the x axis of a 2d world.
+           ycor = 0,            -- Defines the position of the agent in the y axis of a 2d world.
+           head = 0,            -- The direction the agent is facing at.
+           shape = 'triangle',  -- The form of an agent. 
+           color = 'yellow',    -- By default agents are yellow.
+           linked = {},         -- A set of references to another objects (those who are linked with the agent)
+       }
+   },
+   order = {
+       1
+   },
+   size = 1
+}
+
+]]--
+
+```
+* `links`
+
+TODO
+
+* `patches`
 
 TODO
 
