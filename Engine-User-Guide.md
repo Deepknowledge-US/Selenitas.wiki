@@ -99,7 +99,20 @@ In the first case we are using `.` , in the second case we need to use `:`. This
 
 ### Setup fase
 
-TODO
+
+The setup block is defined by the setup function, being this the place where we must create the collections we are going to work with. This function is executed once at the beginning of the simulation and is in charge of generating the initial configuration of the system. The only entry it receives is an anonymous function that users must define according to their needs:
+```lua 
+setup(function()
+
+    Config.num_agents = 10
+
+    Agents1 = Agents_Collection()
+
+    ...
+end)
+```
+**Important**: It is necessary that the name that we give to the collections **begins by capital letter**, this will make that variable to be **global**, being able to be called by functions other than setup, otherwise (without the capital letter) the collection will only be visible inside the setup function. 
+
 
 ### Run fase
 
