@@ -260,7 +260,7 @@ After this step, all the declared collections can make use of the associated met
        })
    end
    ```
-**Important **: Note that the **collection methods must be called using ` : `**. This is something that we inherit from the Lua language.
+**Important**: Note that the **collection methods must be called using ` : `**. This is something that we inherit from the Lua language.
 
 
 In the file `utilities.lua` we can find some basic methods inspired by NetLogo, they greatly facilitate working  with agent collections. Probably, the most important is `ask`, a method that allows to execute the same procedure (by means of an anonymous function) on all the elements in the collection:
@@ -319,3 +319,5 @@ ask(Nodes, function(agent)
     end)
 end)
 ```
+
+See Engine API section for more info about methods and functions.
