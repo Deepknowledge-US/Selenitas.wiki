@@ -194,7 +194,7 @@ Agents1 = {
    agents = {
        1 = {
            id      = 1,              -- Agents will have an id.
-           pos     = 0,              -- Is a vector that defines the position of the agent in the world.
+           pos     = {0,0,0,...},    -- Is a vector that defines the position of the agent in the world.
            color   = {0,1,1,1},      -- RGBA vector. By default agents are yellow.
            head    = 0,              -- The direction the agent is facing at.
            shape   = 'triangle',     -- The form of an agent. 
@@ -214,6 +214,23 @@ Agents1 = {
 ]]--
 
 ```
+
+These are the basic parameters, but it is also possible to add new parameters if necessary. To do so, just specify them inside the table while adding new agent:
+
+
+```lua
+
+Agents1:add({
+    ['new_param'] = some_value,
+    ...
+})
+
+```
+This agent will have, besides all the previous ones, the new specified parameter.
+The agents also have a series of methods, see the "API_Engine" section for more information.
+
+
+
 * `Relational`
 
 TODO
