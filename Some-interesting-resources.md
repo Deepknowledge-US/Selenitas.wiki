@@ -39,6 +39,9 @@ Cuda (**Antonio**):
 
 * https://github.com/willcrichton/terracuda
 
+Multithreading (**Antonio**):
+* http://lualanes.github.io/lanes/
+
 Additional sites related to Lua:
 
 * https://www.geeks3d.com (**Antonio**, look at GeexLab). For example, they talk about the conversion of everything to Lua 5.4.
