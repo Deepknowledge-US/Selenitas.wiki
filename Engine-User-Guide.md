@@ -193,13 +193,16 @@ This results in:
 Agents1 = {
    agents = {
        1 = {
-           id = 1,              -- Agents will have an id.
-           xcor = 0,            -- Defines the position of the agent in the x axis of a 2d world.
-           ycor = 0,            -- Defines the position of the agent in the y axis of a 2d world.
-           head = 0,            -- The direction the agent is facing at.
-           shape = 'triangle',  -- The form of an agent. 
-           color = 'yellow',    -- By default agents are yellow.
-           linked = {},         -- A set of references to another objects (those who are linked with the agent)
+           id      = 1,              -- Agents will have an id.
+           pos     = 0,              -- Is a vector that defines the position of the agent in the world.
+           color   = {0,1,1,1},      -- RGBA vector. By default agents are yellow.
+           head    = 0,              -- The direction the agent is facing at.
+           shape   = 'triangle',     -- The form of an agent. 
+           size    = 1,              -- It is possible to change the size of the agents with this parameter
+           visible = true,           -- By default agents are visibles.
+           z_order = 1,              -- The order to be drawn
+           label   = '',             -- Agents will have an empty label by default
+           label_color = {1,1,1,1}   -- The color of the label
        }
    },
    order = {
