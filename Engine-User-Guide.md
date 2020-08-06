@@ -178,8 +178,8 @@ It is also possible to use the `create_n` method. See "Handling Collections" sec
 
 ### About agents
 
-The agents of which the collections are composed, are abstract entities with which we will try to imitate the components (real or virtual) of the system we are trying to simulate. We are considering three types of abstract entities:
-* `agents`:
+The agents of which the collections are composed, are abstract entities with which we will try to imitate the components (real or virtual) of the system we are trying to simulate. We are considering three types of agents:
+* `Mobil`:
     * Used when creating an instance of Agents_Collection. When adding agents to an existing collection, we can specify the parameters that these agents will have (valid for any collection), however there are a series of properties that are given by default and that will be overwritten in case the user specifies it. In the following example we can see the aspect of a collection to which we have added an element without attributes:
 
 ```lua
@@ -211,11 +211,11 @@ Agents1 = {
 ]]--
 
 ```
-* `links`
+* `Relational`
 
 TODO
 
-* `patches`
+* `Cell`
 
 TODO
 
