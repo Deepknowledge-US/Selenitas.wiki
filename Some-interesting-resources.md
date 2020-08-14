@@ -42,6 +42,9 @@ Cuda (**Antonio**):
 Multithreading (**Antonio**):
 * http://lualanes.github.io/lanes/
 
+Shuffle and remove agents collections:
+* https://stackoverflow.com/questions/12394841/safely-remove-items-from-an-array-table-while-iterating
+
 Additional sites related to Lua:
 
 * https://www.geeks3d.com (**Antonio**, look at GeexLab). For example, they talk about the conversion of everything to Lua 5.4.
