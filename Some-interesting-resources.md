@@ -26,6 +26,7 @@ Miscellaneous utilities and Lua scripts that may be interesting to have at hand 
 * https://github.com/atrilla/aima (implementation of some algorithms from the AIMA book) (**Pablo**)
 * https://github.com/FourierTransformer/ftcsv (Interfaz rápido para CSV)
 * https://github.com/lujian101/LuaTableOptimizer
+* https://github.com/EvandroLG/array.lua
 
 about Graphs: (**Enrique**, for you)
 
