@@ -4,6 +4,7 @@ The two most common repositories, and where we have to look for modules already 
 
 * [LuaRocks](https://luarocks.org)
 * [Awesome Lua](https://github.com/LewisJEllis/awesome-lua)
+* [Otro Awesome Lua](https://github.com/uhub/awesome-lua)
 
 I find it more comfortable to look at it in the former, because it offers some categorization at a glance. It's worth spending a day looking at what's there and reusing or building on existing solutions, but there are things that are not there and can be found at LuaRocks. Keep in mind that some libraries may appear inside others because they are utility packages. And you will find (for example for **Enrique**) a part dedicated to OOP with the most complete couple of libraries... but even from OOP there are other libraries available in LuaRocks.
 
@@ -24,6 +25,7 @@ Miscellaneous utilities and Lua scripts that may be interesting to have at hand 
 * https://github.com/Yonaba/Algorithm-Implementations (**Pablo**)
 * https://github.com/atrilla/aima (implementation of some algorithms from the AIMA book) (**Pablo**)
 * https://github.com/FourierTransformer/ftcsv (Interfaz rápido para CSV)
+* https://github.com/lujian101/LuaTableOptimizer
 
 about Graphs: (**Enrique**, for you)
 
