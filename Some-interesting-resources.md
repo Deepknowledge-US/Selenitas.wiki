@@ -23,6 +23,7 @@ Miscellaneous utilities and Lua scripts that may be interesting to have at hand 
 * https://github.com/lorensi/luafuzzy (Fuzzy Logic)
 * https://github.com/Yonaba/Algorithm-Implementations (**Pablo**)
 * https://github.com/atrilla/aima (implementation of some algorithms from the AIMA book) (**Pablo**)
+* https://github.com/FourierTransformer/ftcsv (Interfaz rápido para CSV)
 
 about Graphs: (**Enrique**, for you)
 
