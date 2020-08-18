@@ -27,6 +27,7 @@ Miscellaneous utilities and Lua scripts that may be interesting to have at hand 
 * https://github.com/FourierTransformer/ftcsv (Interfaz rápido para CSV)
 * https://github.com/lujian101/LuaTableOptimizer
 * https://github.com/EvandroLG/array.lua
+* https://github.com/starwing/luaiter (librería funcional q permite definir patrones como funciones)(**Enrique**)
 
 about Graphs: (**Enrique**, for you)
 
