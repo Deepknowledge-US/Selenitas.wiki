@@ -1,5 +1,6 @@
 # Colección de cambios pendientes (sobre la versión master)
 
+## Entorno de programación
   - [ ] Arreglar los problemas de tamaño de la ventana gráfica global.
   - [ ] Descargar por defecto una carpeta de ejemplos y no añadirlas al compilado. Permitir que se puedan refrescar los ejemplos descargando un zip independiente 
   (a nivel de Github, hacerlo sencillo).
