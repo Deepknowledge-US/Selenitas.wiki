@@ -15,3 +15,8 @@
   - [ ] Añadir una barra de herramientas bajo el menú con:
     - [ ] Sección de "Simulación" (como un reproductor): O (setup) , || > (play/stop) , >> (step), (ticks)
     - [ ] Sección de Ficheros bajo el menú: Open, Save, Reload
+
+## Motor/Lenguaje de Programación
+
+## Ambos
+  - [ ] Añadir instrucciones para manejar propiedades visuales desde el lenguaje.
