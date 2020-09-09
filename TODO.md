@@ -10,3 +10,4 @@
     1. Eje X positivo hacia la derecha.
     1. Eje Y positivo hacia arriba.
     1. Rotación en radianes: 0 rad -> (1,0), $\pi/2$ rad -> (0,1)
+  - [ ] Hacer que los recursos de los modelos (shapes,...) sean independientes del motor... pensar cómo.
