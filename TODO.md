@@ -12,4 +12,4 @@
     1. Rotación en radianes: (cos 0, sin 0) -> (1,0), (cos pi/2, sin pi/2) -> (0,1), (cos pi, sin pi) -> (-1,0), ...
   - [ ] Hacer que los recursos de los modelos (shapes,...) sean independientes del motor... pensar cómo.
   - [ ] Crear una barra de "Simulación" bajo el menú (como un reproductor): O (setup) , || > (play/stop) , >> (step), (ticks)
-  - [] Añadir una barra de Ficheros bajo el menú: Open, Save, Reload
+  - [ ] Añadir una barra de Ficheros bajo el menú: Open, Save, Reload
