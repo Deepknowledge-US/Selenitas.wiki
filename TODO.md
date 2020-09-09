@@ -6,3 +6,7 @@
   - [ ] Cambiar el comportamiento de movimiento de la cámara (invertir).
   - [ ] Eliminar toda la parte de configuración de los ficheros de modelos (inicial y final), y dejar únicamente lo que sea imprescindible. Lo que se hace es cargar un modelo de configuración estándar común a todos los modelos. Un usuario avanzado puede copiar ese fichero de configuración a la carpeta del modelo y adaptarlo a sus necesidades. En ese caso, se leerá el fichero local en vez del global.
   - [ ] Eliminar las opciones ticks, xsize, ysize de la configuración. No tienen sentido ni para el modelo ni para el motor gráfico.
+  - [ ] Usar sistema de referencia matemático habitual:
+    1. Eje X positivo hacia la derecha.
+    1. Eje Y positivo hacia arriba.
+    1. Rotación en radianes: 0 rad -> (1,0), $\pi/2$ rad -> (0,1)
