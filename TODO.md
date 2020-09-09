@@ -9,5 +9,5 @@
   - [ ] Usar sistema de referencia matemático habitual:
     1. Eje X positivo hacia la derecha.
     1. Eje Y positivo hacia arriba.
-    1. Rotación en radianes: (cos 0, sin 0) -> (1,0), (cos pi/2, sin pi/2) -> (0,1), (cos pi, sin pi) -> (-1,0), (cos 3pi/2, sin 3pi/2) -> (0,-1),
+    1. Rotación en radianes: (cos 0, sin 0) -> (1,0), (cos pi/2, sin pi/2) -> (0,1), (cos pi, sin pi) -> (-1,0), ...
   - [ ] Hacer que los recursos de los modelos (shapes,...) sean independientes del motor... pensar cómo.
