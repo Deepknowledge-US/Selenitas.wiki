@@ -2,7 +2,7 @@
 
 ## Entorno de programación
   - [x] Arreglar los problemas de tamaño de la ventana gráfica global.
-  - [x] Convertir las ventanas de parámetros en ventanas movibles/minimizables/etc.
+  - [ ] Convertir las ventanas de parámetros en ventanas movibles/minimizables/etc.
   - [ ] Descargar por defecto una carpeta de ejemplos y no añadirlas al compilado. Permitir que se puedan refrescar los ejemplos descargando un ZIP independiente (a nivel de Github, hacerlo sencillo).
   - [x] Cambiar el comportamiento de movimiento de la cámara (invertir).
   - [x] Eliminar toda la parte de configuración de los ficheros de modelos (inicial y final), y dejar únicamente lo que sea imprescindible. Lo que se hace es cargar un modelo de configuración estándar común a todos los modelos. Un usuario avanzado puede copiar ese fichero de configuración a la carpeta del modelo y adaptarlo a sus necesidades. En ese caso, se leerá el fichero local en vez del global.
