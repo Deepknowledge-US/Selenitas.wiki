@@ -5,13 +5,6 @@ The basic usage has been explained, following there is a full API reference for 
     * **Parameters**: None
     * **Returns**: `nil`
 
-* `set_world_dimensions(width, height)`
-    * **Description**: sets world space in 2D, using pixels as unit. For using different units, provide an scale using the `set_coordinate_scale` before calling this function.
-    * **Parameters**:
-        * `width` (number): the width of the space.
-        * `height` (number): the height of the space.
-    * **Returns**: `nil`
-
 * `set_coordinate_scale(factor)`
     * **Description**: allows scaling the world space for using units different to pixels. Must be called before setting the world dimensions. This scale also affects agents' positions.
     * **Parameters**:
@@ -43,9 +36,3 @@ The basic usage has been explained, following there is a full API reference for 
     * **Parameters**:
         * `time` (number): the time in seconds to wait before each step. It must be a positive number.
     * **Returns**: `nil`
-
-* `set_simulation_params(params)`
-    * **Description**: sets simulation parameters that can be exposed via the UI. The parameters exposed can then be modified using UI controls automatically created by the graphic engine.
-    * **Parameters**:
-        * `params` (Params): simulation parameters object. Check the `Params` class of the simulations engine for more information.
-    * **Returns**: `nil` 
