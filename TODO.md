@@ -13,8 +13,8 @@
     1. Rotación en radianes: (cos 0, sin 0) -> (1,0), (cos π/2, sin π/2) -> (0,1), (cos π, sin π) -> (-1,0), ...
   - [ ] Hacer que los recursos de los modelos (shapes,...) sean independientes del motor... pensar cómo.
   - [ ] Añadir una barra de herramientas bajo el menú con:
-    - [ ] Sección de "Simulación" (como un reproductor): |< (setup) , || > (play/stop) , >> (step), (ticks)
-    - [ ] Sección de Ficheros bajo el menú: Open, Save, Reload
+    - [ ] Sección de "Simulación" (como un reproductor): &#9198; (setup) , &#9199; (play/stop) , &#10144; (step), &#9203;(ticks)
+    - [ ] Sección de Ficheros bajo el menú: &#128459; (New), &#128194; (Open), &#128190; (Save), &#8634; (Reload), &#128221; (edit)
 
 ## Motor/Lenguaje de Programación
 
