@@ -14,19 +14,12 @@ First of all, the graphic engine must be included in each of the files it is use
 local graphicengine = require 'Visual.graphicengine'
 ```
 
-After this is done, the graphic engine can be configured before being started. **The following configurations are mandatory**:
+After this is done, the graphic engine can be configured before being started. A basic configuration with **mandatory configurations**:
 
 ```lua
-GraphicEngine.set_world_dimensions(width, height)
 GraphicEngine.set_setup_function(setup_func)
 GraphicEngine.set_step_function(run_func)
-GraphicEngine.set_simulation_params(Config)
 ```
 
-`set_world_dimensions` defines the size of the space to be visualized. This is expressed in pixels. If you want to use a different unit, a
-`set_coordinate_scale` function is provided.
-
-After this, references to the `setup` and the `run` functions must be provided. The `set_simulation_params` provides the simulation parameters.
+References to the `setup` and the `run` functions must be provided.
 On top of these mandatory configurations, additional settings can be provided, as specified in the API Reference.
-
-After the graphic engine has been properly configured, the `GraphicEngine.init` function must be called. This will start the graphic engine using the configurations specified.
