@@ -4,4 +4,4 @@ If you are looking for the documentation, please go this site: https://fsancho.g
 
 ## Internal Todo
 
-- List of changes TODO (in spanish).
+- [List of changes TODO](https://github.com/fsancho/Selenitas/wiki/TODO) (in spanish).
