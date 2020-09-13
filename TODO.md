@@ -6,10 +6,13 @@
   - [ ] Convertir las ventanas de parámetros en ventanas movibles/minimizables/etc.:
     - Cambiar todo lo relacionado con parámetros internos a una librería/clase llamada 'interface'.
 
-        interface:create_window(name) : Crea una ventana nueva de parámetros/plots/etc
-        window_name:create_slider(name,min,max,inc,value): crea un slider en window_name
-        interface:update_values : actualiza los valores de todos los parámetros (para ponerlo en el bucle go)
-        interface.name para acceder al valor de un parámetro dado por un widget del interfaz
+        `interface:create_window(name,...)` : Crea una ventana nueva de parámetros/plots/etc
+
+        `window_name:create_slider(name,min,max,inc,value)`: crea un slider en window_name
+
+        `interface:update_values` : actualiza los valores de todos los parámetros (para ponerlo en el bucle go)
+
+        `interface.name` para acceder al valor de un parámetro dado por un widget del interfaz
 
     - Para representar los widgets, mantener el orden de creación del código.
     - Arreglar el problema de los slider con valores enteros. El original de Slab parece que lo hace. Si hace falta, añadir una opción para indicar si es de tipo entero o no.
