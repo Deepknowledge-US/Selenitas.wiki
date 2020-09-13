@@ -3,7 +3,7 @@
 ## Entorno de programación
   - [ ] Arreglar los problemas de tamaño de la ventana gráfica global. **Reabierto**. Sigue dando problemas: hacer que la ventana de Selenitas sea modificable, maximizable, minimizable, etc... Usar funciones del OS para reconocer el tamaño máximo disponible y no pasarse. Más adelante debería mantenerse algo en el fichero de configuración sobre preferencias del usuario y de esa forma adaptarse a la última elección hecha.
   - [ ] Cuando un fichero se recarga, no debería reactualizarse todo... al menos, posición y tamaño de la ventana ppal deberían mantenerse.
-  - [ ] Convertir las ventanas de parámetros en ventanas movibles/minimizables/etc.:
+  - [ ] Respecto a las ventanas internas de parámetros e interfaz:
     - Cambiar todo lo relacionado con parámetros internos a una librería/clase llamada 'interface'.
 
         `interface:create_window(name,...)` : Crea una ventana nueva de parámetros/plots/etc
@@ -17,12 +17,17 @@
     - Para representar los widgets, mantener el orden de creación del código.
     - Arreglar el problema de los slider con valores enteros. El original de Slab parece que lo hace. Si hace falta, añadir una opción para indicar si es de tipo entero o no.
     - Añadir más tipos de widgets.
+    - Eliminar botón de cerrar ventanas de parámetros.
+    - Añadir botón de minimizar ventanas de parámetros
+    - Añadir opción de mover ventanas de parámetros
+    - Añadir ocultar ventanas de parámetros
+    - Añadir menú con nombres de ventanas de parámetros existentes (ahora hay algo parecido con una sola ventana).
 
   - [ ] Descargar por defecto una carpeta de ejemplos y no añadirlas al compilado. Permitir que se puedan refrescar los ejemplos descargando un ZIP independiente (a nivel de Github, hacerlo sencillo).
   - [ ] Cambiar el comportamiento de movimiento de la cámara (invertir). **Reabierto**. Ajustar la velocidad de cambio al lugar de pulsación, y ajustar la velocidad del zoom para que sea utilizable. Poner los valores de zoom como ajustables por configuración de la herramienta.
-  - [ ] Eliminar toda la parte de configuración de los ficheros de modelos (inicial y final), y dejar únicamente lo que sea imprescindible. Lo que se hace es cargar un modelo de configuración estándar común a todos los modelos. Un usuario avanzado puede copiar ese fichero de configuración a la carpeta del modelo y adaptarlo a sus necesidades. En ese caso, se leerá el fichero local en vez del global. **Reabierto**, sigue habiendo rastros importantes de una configuración que no tiene porqué manejar el usuario en cada modelo.
+  - [ ] Eliminar toda la parte de configuración de los ficheros de modelos (inicial y final), y dejar únicamente lo que sea imprescindible. Lo que se hace es cargar un modelo de configuración estándar común a todos los modelos. Un usuario avanzado puede copiar ese fichero de configuración a la carpeta del modelo y adaptarlo a sus necesidades. En ese caso, se leerá el fichero local en vez del global. **Reabierto**, sigue habiendo rastros importantes de una configuración que no tiene porqué manejar el usuario en cada modelo. Importante: Eliminar los require inciales comunes y el setup/start finales del código
   - [ ] Eliminar las opciones `ticks`, `xsize`, `ysize` de la configuración. No tienen sentido ni para el modelo ni para el motor gráfico.
-  - [ ] Usar sistema de referencia matemático habitual: *Reabirto*. Sigue sin funcionar bien.
+  - [ ] Usar sistema de referencia matemático habitual: **Reabirto**. Sigue sin funcionar bien.
     1. Eje X positivo hacia la derecha.
     1. Eje Y positivo hacia arriba.
     1. Rotación en radianes: `(cos 0, sin 0) = (1,0)`, `(cos π/2, sin π/2) = (0,1)`, `(cos π, sin π) = (-1,0)`, ...
@@ -31,8 +36,40 @@
     - [ ] Sección de "Simulación" (como un reproductor): &#9198; (setup) , &#9199; (play/stop) , &#10144; (step), &#9203;(ticks)
     - [ ] Sección de Ficheros (aunque siga en el menú): &#128459; (New), &#128194; (Open), &#128190; (Save), &#8634; (Reload), &#128221; (edit)
   - [ ] Añadir un menú de "Simulación" (aunque se repita en la barra de herramientas).
+  - [ ] Puedes cambiar un fichero mientras tienes abierto Selenitas, pero si lo cierras y vuelves a abrirlo, te ha machacado los cambios (por ejemplo, si cometes un error y Selenitas se cierra).
+  - [ ] Cambiar "Time between steps" por "\Delta T" (y pensar si se hace más pequeño).
+  - [ ] Añadir "ticks" como variable global, y mostrarlo en la barra de herramientas.
+  - [ ] Ejemplos fuera del ejecutable!!!! Que el usuario se los descargue por separado, y puede configurar la carpeta raíz en que por defecto comenzará la búsqueda de modelos.
+  - [ ] A veces hay que pulsar 2 veces un botón para que haga algo.
+  - [ ] Adaptar todo para que el background sea blanco (o al menos un color mucho más claro). Hay que hacer pruebas, pero tiene más sentido para poder hacer simulaciones que después se puedan imprimir fotogramas.
+  - [ ] Añadir compatibilidad para UTF8
+  - [ ] ¿Cuántos caracteres admite label en una línea? Flexibilizar el uso de representación en el modelo.
 
 ## Motor/Lenguaje de Programación
+  - [ ] Cambiar propiedad de agente: `head` -> `heading` (por cierto, ¿porqué es un vector de 2 posiciones?, para el plano es solo un dato numérico). Hacer que el ángulo se restrinja (en [0. 2pi]) en las funciones que lo modifiquen. `rt` y `lt` están al revés (suman y restan ángulos en sentido contrario). Y por alguna extraña razón el valor por defecto de `head` (que debe ser heading) es pi/2.
+  - [ ] Cambiar "dist_euc_to_agent" a "dist_euc_to". Unificar las dos dist_euc (tratarla igual si recibe un vector o un agente, como hace move_to).
+  - [ ] Comprobar el comportamiento de move_to (modelo Link_Walking). Cuando se intenta usar, parece que se enlaza el segundo agente a la posición del primero.
+  - [ ] Los links deben crearse por defecto con `visible = true` (en general, cualquier agente).
+  - [ ] Definir `one_of` para listas ... que devuelve al azar un elemento de la lista.
+  - [ ] Existe Kill_and_purge? de colección?
+  - [ ] Añadir función de truncado/redondeo para números (ver test_pos_head).
+  - [ ] Experimentar con un nuevo formato de escritura de ask:
+    
+    for agente in ordered(col) do
+       ag ....
+    end
+
+    for agente in shuffle(col) do
+       ag ...
+    end
+
 
 ## Ambos
   - [ ] Añadir instrucciones para manejar propiedades visuales desde el lenguaje.
+  - [ ] Aunque no haya simulación en curso, el sistema está continuamente trabajando... no sé si es problema de cómo está programado que Löve gestione la ejecución.
+  - [ ] Controlar los errores en Selenitas, no puede cerrarse la aplicación si el usuario comete un error de programación.
+  - [ ] Crear función stop_run que pare la ejecución del modelo. Se ejecuta desde el modelo, pero afecta al comportamiento de Löve. En general, el cambio "Config.go = false" no para la ejecución. Parece un problema de cómo está programado el ciclo en Love. En todo caso, debería ser una instrucción propia del lenguaje.
+  - [ ] Añadir ejemplos de agentes estructurales: grid, grid-toro, grafo, etc...
+
+
+
