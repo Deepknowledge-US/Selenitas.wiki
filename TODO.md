@@ -51,7 +51,7 @@
   - [x] Comprobar el comportamiento de `move_to` (modelo *Link_Walking*). Cuando se intenta usar, parece que se enlaza el segundo agente a la posición del primero.
   - [x] Los links deben crearse por defecto con `visible = true` (en general, cualquier agente).
   - [x] Definir `one_of` para listas ... que devuelve al azar un elemento de la lista.
-  - [ ] ¿Existe `Kill_and_purge`?, en los ejemplos no se usa, sino que se pone una instrucción bajo la otra.
+  - [x] ¿Existe `Kill_and_purge`?, en los ejemplos no se usa, sino que se pone una instrucción bajo la otra.
   - [ ] Añadir función de truncado/redondeo para números (ver *test_pos_head*).
   - [ ] Experimentar con un nuevo formato de escritura de `ask` (quizás `ask` desaparezca):
     
