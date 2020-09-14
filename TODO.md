@@ -70,4 +70,9 @@
   - [ ] Aunque no haya simulación en curso, el sistema está continuamente trabajando... no sé si es problema de cómo está programado que Löve gestione la ejecución.
   - [ ] Controlar los errores en Selenitas, no puede cerrarse la aplicación si el usuario comete un error de programación.
   - [ ] Crear función `stop_run` que pare la ejecución del modelo. Se ejecuta desde el modelo, pero afecta al comportamiento de Löve. En general, el cambio `Config.go = false que hay actualmente no para la ejecución (parece un problema de cómo está programado el ciclo en Love). En todo caso, debería ser una instrucción propia del lenguaje, que es mucho más intuitivo de usar (y que tendrá como consecuencia que además, se modifique la condición del botón de ejecución).
+  - [ ] Añadir funciones:
+    - `stop_simulation` que para la ejecución (ha de modificar el botón de la barra de herramientas).
+    - `run_simulation` que comience la simulación (ha de modificar el botón de la barra de herramientas).
+    - `step_simulation` que ejecuta un solo paso de simulación.
+    - `setup_simulation` o `reset_simulation` que borra todo y reinicia el modelo según la función SETUP. 
   - [ ] Añadir ejemplos de agentes estructurales: grid, grid-toro, grafo, etc...
