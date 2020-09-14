@@ -49,7 +49,7 @@
   - [x] Cambiar propiedad de agente: `head` -> `heading` (por cierto, ¿porqué es un vector de 2 posiciones?, para el plano es solo un dato numérico). Hacer que el ángulo se restrinja (en `[0, 2pi]`) en las funciones que lo modifiquen. `rt` y `lt` están al revés (suman y restan ángulos en sentido contrario). Y por alguna extraña razón el valor por defecto de `head` (que debe ser `heading`) es `pi/2`.
   - [x] Cambiar `dist_euc_to_agent` a `dist_euc_to`. Unificar las funciones de distancia (tratarla igual si recibe un vector o un agente, como hace `move_to`).
   - [x] Comprobar el comportamiento de `move_to` (modelo *Link_Walking*). Cuando se intenta usar, parece que se enlaza el segundo agente a la posición del primero.
-  - [x] Los links deben crearse por defecto con `visible = true` (en general, cualquier agente).
+  - [x] Todos los agentes (relacionales, estructurales, móviles) deben crearse por defecto con `visible = true`.
   - [x] Definir `one_of` para listas ... que devuelve al azar un elemento de la lista.
   - [x] ¿Existe `Kill_and_purge`?, en los ejemplos no se usa, sino que se pone una instrucción bajo la otra.
   - [x] Añadir función de truncado/redondeo para números (ver *test_pos_head*).
