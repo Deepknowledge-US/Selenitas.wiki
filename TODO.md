@@ -60,7 +60,7 @@
        ag ....
     end
 
-    for agente in shuffle(col) do
+    for agente in shuffled(col) do
        ag ...
     end
 ```
