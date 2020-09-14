@@ -76,3 +76,9 @@
     - `step_simulation` que ejecuta un solo paso de simulación.
     - `setup_simulation` o `reset_simulation` que borra todo y reinicia el modelo según la función SETUP. 
   - [ ] Añadir ejemplos de agentes estructurales: grid, grid-toro, grafo, etc...
+
+## Simulación acelerada
+- [ ] Acelerar partes del motor desde Lua para CPUs multinúcleo
+- [ ] Seleccionar una tecnología para computación paralela con GPUs que sirva para AMD y NVIDIA: HIP, SYCL, OpenCL, Vulkan+VUDA+OpenCL...
+- [ ] Acelerar la operación de diffuse con CPUs multinúcleo y con GPUs
+- [ ] Hacer una selección de funciones "acelerables" en GPUs que pueda ser suficiente para la mayoría de modelos.
