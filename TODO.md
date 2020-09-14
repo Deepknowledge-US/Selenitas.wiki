@@ -34,7 +34,7 @@
     1. Rotación en radianes: `(cos 0, sin 0) = (1,0)`, `(cos π/2, sin π/2) = (0,1)`, `(cos π, sin π) = (-1,0)`, ...
   - [ ] Hacer que los recursos de los modelos (`shapes`,...) sean independientes del motor... pensar cómo.
   - [ ] Añadir una barra de herramientas bajo el menú con:
-    - [ ] Sección de "Simulación" (como un reproductor): &#9198; (setup) , &#9199; (play/stop) , &#10144; (step), &#9203;(ticks)
+    - [ ] Sección de "Simulación" (como un reproductor): &#9198; (setup) , &#9199; (play/stop) , &#10144; (step), &#9203;(ticks), &#128065;(view/not view)
     - [ ] Sección de Ficheros (aunque siga en el menú): &#128459; (New), &#128194; (Open), &#128190; (Save), &#8634; (Reload), &#128221; (edit)
   - [ ] Añadir un menú de "Simulación" (aunque se repita en la barra de herramientas) donde esté "Run/Stop", "Reset/Setup", "Reload",... y con atajos de teclado.
   - [ ] Puedes cambiar un fichero mientras tienes abierto Selenitas, pero si lo cierras y vuelves a abrirlo, te ha machacado los cambios (por ejemplo, si cometes un error y Selenitas se cierra).
