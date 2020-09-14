@@ -2,7 +2,7 @@
 
 ## Entorno de programación
   - [ ] Arreglar los problemas de tamaño de la ventana gráfica global. **Reabierto**. Sigue dando problemas: hacer que la ventana de Selenitas sea modificable, maximizable, minimizable, etc... Usar funciones del OS para reconocer el tamaño máximo disponible y no pasarse. Más adelante debería mantenerse algo en el fichero de configuración sobre preferencias del usuario y de esa forma adaptarse a la última elección hecha.
-  - [ ] Cuando un fichero se recarga, no debería reactualizarse todo... al menos, posición y tamaño de la ventana ppal deberían mantenerse.
+  - [x] Cuando un fichero se recarga, no debería reactualizarse todo... al menos, posición y tamaño de la ventana ppal deberían mantenerse.
   - [ ] Respecto a las ventanas internas de parámetros e interfaz:
     - Cambiar todo lo relacionado con parámetros internos a una librería/clase llamada 'interface'.
 
