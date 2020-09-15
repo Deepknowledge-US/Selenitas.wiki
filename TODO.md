@@ -65,6 +65,7 @@ local function round(x, n)
     return x / n
 end
 ```
+  - [ ] Hacer que en las llamadas a las colecciones para iterar en los agentes (por ejemplo, `pairs`) no sea necesario poner `Col.agents`, y valga con `Col`.
   - [ ] Experimentar con un nuevo formato de escritura de `ask` (quizás `ask` desaparezca):
     
 ```
