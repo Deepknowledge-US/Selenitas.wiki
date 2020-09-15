@@ -65,6 +65,12 @@ local function round(x, n)
     return x / n
 end
 ```
+  - [ ] Añadir `random-float(a,b)`:
+```
+local function random_float(a,b)
+    return a + (b-a) * math.random();
+end
+```
   - [ ] Hacer que en las llamadas a las colecciones para iterar en los agentes (por ejemplo, `pairs`) no sea necesario poner `Col.agents`, y valga con `Col`.
   - [ ] Experimentar con un nuevo formato de escritura de `ask` (quizás `ask` desaparezca):
     
