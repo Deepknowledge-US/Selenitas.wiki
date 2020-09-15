@@ -53,6 +53,16 @@
   - [x] Todos los agentes (relacionales, estructurales, móviles) deben crearse por defecto con `visible = true`.
   - [x] Definir `one_of` para listas ... que devuelve al azar un elemento de la lista.
   - [x] ¿Existe `Kill_and_purge`?, en los ejemplos no se usa, sino que se pone una instrucción bajo la otra.
+  - [ ] Cambiar nombre de kill_n_purge por kill_and_purge.
+  - [ ] Cambiar `n_decimals` por `round`:
+```
+local function round(x, n)
+    n = math.pow(10, n or 0)
+    x = x * n
+    if x >= 0 then x = math.floor(x + 0.5) else x = math.ceil(x - 0.5) end
+    return x / n
+end
+```
   - [x] Añadir función de truncado/redondeo para números (ver *test_pos_head*).
   - [ ] Experimentar con un nuevo formato de escritura de `ask` (quizás `ask` desaparezca):
     
