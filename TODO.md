@@ -26,7 +26,7 @@
     1. Descargar carpeta de ejemplos (que más adelante podrán llevar un tutorial o lo que sea).
     1. En Selenitas se puede configurar la carpeta raíz en que, por defecto, comenzará la búsqueda de modelos.
   - [x] Cambiar el comportamiento de movimiento de la cámara (invertir). **Reabierto**. Ajustar la velocidad de cambio al lugar de pulsación (el punto donde se pincha es el que se desplaza exactamente). 
-  - Ajustar la velocidad del zoom para que sea utilizable. Poner los valores de zoom como ajustables por configuración de la herramienta. **(Necesita aclaración)**.
+  - [ ] Ajustar la velocidad del zoom para que sea utilizable. Poner los valores de zoom como ajustables por configuración de la herramienta. **(Necesita aclaración)**.
   - [x] Eliminar toda la parte de configuración de los ficheros de modelos (inicial y final), y dejar únicamente lo que sea imprescindible. Lo que se hace es cargar un modelo de configuración estándar común a todos los modelos. Un usuario avanzado puede copiar ese fichero de configuración a la carpeta del modelo y adaptarlo a sus necesidades. En ese caso, se leerá el fichero local en vez del global. **Reabierto**, sigue habiendo rastros importantes de una configuración que no tiene porqué manejar el usuario en cada modelo. Importante: Eliminar los `require` inciales comunes y el `setup/start` finales del código.
   - [ ] Eliminar las opciones `ticks`, `xsize`, `ysize` de la configuración. No tienen sentido ni para el modelo ni para el motor gráfico.
   - [ ] Usar sistema de referencia matemático habitual: **Reabierto**. Sigue sin funcionar bien.
@@ -42,7 +42,7 @@
   - [x] Cambiar "Time between steps" por "\Delta T" (y pensar si se hace más pequeño).
   - [ ] Añadir "ticks" como variable global, y mostrarlo en la barra de herramientas.
   - [ ] A veces hay que pulsar 2 veces un botón para que haga algo.
-  - [ ] Adaptar todo para que el background sea blanco (o al menos un color mucho más claro). Hay que hacer pruebas, pero tiene más sentido para poder hacer simulaciones que después se puedan imprimir fotogramas.
+  - [x] Adaptar todo para que el background sea blanco (o al menos un color mucho más claro). Hay que hacer pruebas, pero tiene más sentido para poder hacer simulaciones que después se puedan imprimir fotogramas. **Se puede configurar, evaluar cambiar color por defecto**.
   - [ ] Añadir compatibilidad para UTF8.
   - [ ] ¿Cuántos caracteres admite `label` en una línea? Flexibilizar el uso de representación en el modelo.
 
