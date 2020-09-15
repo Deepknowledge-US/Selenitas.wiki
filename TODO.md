@@ -84,6 +84,8 @@ end
        ag ...
     end
 ```
+  - [ ] Controlar que las colecciones vacías no deben fallar al iterar sobre ellas.
+  - [ ] Controlar que los operadores de colecciones no fallen al devolver una colección vacía.
 
 ## Ambos
   - [ ] Añadir instrucciones para manejar propiedades visuales desde el lenguaje: Se crea una clase nueva llamada `observer` que tiene posición (dónde mira) y zoom, y se actualizan con el ratón, o se pueden actualizar por programación.
