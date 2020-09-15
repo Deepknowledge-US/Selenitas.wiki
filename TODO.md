@@ -46,6 +46,7 @@
   - [ ] Añadir compatibilidad para UTF8.
   - [ ] ¿Cuántos caracteres admite `label` en una línea? Flexibilizar el uso de representación en el modelo.
   - [ ] El nombre del modelo cargado debe aparecer en el título de la ventana: "Selenitas: Modelo-name".
+  - [ ] Comprobar el uso de los colores... hacen algo raro, al menos, los links.
 
 ## Motor/Lenguaje de Programación
   - [x] Cambiar propiedad de agente: `head` -> `heading` (por cierto, ¿porqué es un vector de 2 posiciones?, para el plano es solo un dato numérico). Hacer que el ángulo se restrinja (en `[0, 2pi]`) en las funciones que lo modifiquen. `rt` y `lt` están al revés (suman y restan ángulos en sentido contrario). Y por alguna extraña razón el valor por defecto de `head` (que debe ser `heading`) es `pi/2`.
