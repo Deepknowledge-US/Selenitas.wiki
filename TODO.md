@@ -25,8 +25,9 @@
     1. Descargar Selenitas ejecutable.
     1. Descargar carpeta de ejemplos (que más adelante podrán llevar un tutorial o lo que sea).
     1. En Selenitas se puede configurar la carpeta raíz en que, por defecto, comenzará la búsqueda de modelos.
-  - [ ] Cambiar el comportamiento de movimiento de la cámara (invertir). **Reabierto**. Ajustar la velocidad de cambio al lugar de pulsación (el punto donde se pincha es el que se desplaza exactamente), y ajustar la velocidad del zoom para que sea utilizable. Poner los valores de zoom como ajustables por configuración de la herramienta.
-  - [ ] Eliminar toda la parte de configuración de los ficheros de modelos (inicial y final), y dejar únicamente lo que sea imprescindible. Lo que se hace es cargar un modelo de configuración estándar común a todos los modelos. Un usuario avanzado puede copiar ese fichero de configuración a la carpeta del modelo y adaptarlo a sus necesidades. En ese caso, se leerá el fichero local en vez del global. **Reabierto**, sigue habiendo rastros importantes de una configuración que no tiene porqué manejar el usuario en cada modelo. Importante: Eliminar los `require` inciales comunes y el `setup/start` finales del código.
+  - [x] Cambiar el comportamiento de movimiento de la cámara (invertir). **Reabierto**. Ajustar la velocidad de cambio al lugar de pulsación (el punto donde se pincha es el que se desplaza exactamente). 
+  - Ajustar la velocidad del zoom para que sea utilizable. Poner los valores de zoom como ajustables por configuración de la herramienta. **(Necesita aclaración)**.
+  - [x] Eliminar toda la parte de configuración de los ficheros de modelos (inicial y final), y dejar únicamente lo que sea imprescindible. Lo que se hace es cargar un modelo de configuración estándar común a todos los modelos. Un usuario avanzado puede copiar ese fichero de configuración a la carpeta del modelo y adaptarlo a sus necesidades. En ese caso, se leerá el fichero local en vez del global. **Reabierto**, sigue habiendo rastros importantes de una configuración que no tiene porqué manejar el usuario en cada modelo. Importante: Eliminar los `require` inciales comunes y el `setup/start` finales del código.
   - [ ] Eliminar las opciones `ticks`, `xsize`, `ysize` de la configuración. No tienen sentido ni para el modelo ni para el motor gráfico.
   - [ ] Usar sistema de referencia matemático habitual: **Reabierto**. Sigue sin funcionar bien.
     1. Eje X positivo hacia la derecha.
@@ -37,8 +38,8 @@
     - [ ] Sección de "Simulación" (como un reproductor): &#9198; (setup) , &#9199; (play/stop) , &#10144; (step), &#9203;(ticks), &#128065;(view/not view)
     - [ ] Sección de Ficheros (aunque siga en el menú): &#128459; (New), &#128194; (Open), &#128190; (Save), &#8634; (Reload), &#128221; (edit)
   - [ ] Añadir un menú de "Simulación" (aunque se repita en la barra de herramientas) donde esté "Run/Stop", "Reset/Setup", "Reload",... y con atajos de teclado.
-  - [ ] Puedes cambiar un fichero mientras tienes abierto Selenitas, pero si lo cierras y vuelves a abrirlo, te ha machacado los cambios (por ejemplo, si cometes un error y Selenitas se cierra).
-  - [ ] Cambiar "Time between steps" por "\Delta T" (y pensar si se hace más pequeño).
+  - [x] Puedes cambiar un fichero mientras tienes abierto Selenitas, pero si lo cierras y vuelves a abrirlo, te ha machacado los cambios (por ejemplo, si cometes un error y Selenitas se cierra). **(Arreglo automático cuando se haga cambio en carga de ejemplos)**.
+  - [x] Cambiar "Time between steps" por "\Delta T" (y pensar si se hace más pequeño).
   - [ ] Añadir "ticks" como variable global, y mostrarlo en la barra de herramientas.
   - [ ] A veces hay que pulsar 2 veces un botón para que haga algo.
   - [ ] Adaptar todo para que el background sea blanco (o al menos un color mucho más claro). Hay que hacer pruebas, pero tiene más sentido para poder hacer simulaciones que después se puedan imprimir fotogramas.
