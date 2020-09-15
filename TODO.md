@@ -54,6 +54,7 @@
   - [x] Definir `one_of` para listas ... que devuelve al azar un elemento de la lista.
   - [x] ¿Existe `Kill_and_purge`?, en los ejemplos no se usa, sino que se pone una instrucción bajo la otra.
   - [ ] Cambiar nombre de kill_n_purge por kill_and_purge.
+  - [x] Añadir función de truncado/redondeo para números (ver *test_pos_head*).
   - [ ] Cambiar `n_decimals` por `round`:
 ```
 local function round(x, n)
@@ -63,7 +64,6 @@ local function round(x, n)
     return x / n
 end
 ```
-  - [x] Añadir función de truncado/redondeo para números (ver *test_pos_head*).
   - [ ] Experimentar con un nuevo formato de escritura de `ask` (quizás `ask` desaparezca):
     
 ```
