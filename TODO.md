@@ -29,7 +29,7 @@
   - [ ] Ajustar la velocidad del zoom para que sea utilizable. Poner los valores de zoom como ajustables por configuración de la herramienta. **(Necesita aclaración)**.
   - [x] Eliminar toda la parte de configuración de los ficheros de modelos (inicial y final), y dejar únicamente lo que sea imprescindible. Lo que se hace es cargar un modelo de configuración estándar común a todos los modelos. Un usuario avanzado puede copiar ese fichero de configuración a la carpeta del modelo y adaptarlo a sus necesidades. En ese caso, se leerá el fichero local en vez del global. **Reabierto**, sigue habiendo rastros importantes de una configuración que no tiene porqué manejar el usuario en cada modelo. Importante: Eliminar los `require` inciales comunes y el `setup/start` finales del código.
   - [ ] Eliminar las opciones `ticks`, `xsize`, `ysize` de la configuración. No tienen sentido ni para el modelo ni para el motor gráfico.
-  - [ ] Usar sistema de referencia matemático habitual: **Reabierto**. Sigue sin funcionar bien.
+  - [x] Usar sistema de referencia matemático habitual: **Reabierto**. Sigue sin funcionar bien.
     1. Eje X positivo hacia la derecha.
     1. Eje Y positivo hacia arriba.
     1. Rotación en radianes: `(cos 0, sin 0) = (1,0)`, `(cos π/2, sin π/2) = (0,1)`, `(cos π, sin π) = (-1,0)`, ...
