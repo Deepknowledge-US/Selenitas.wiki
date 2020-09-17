@@ -89,11 +89,11 @@ end
     -- Ya tenemos shuffled y order, pero hay que llamarlas asi:
 
     for _,agente in ordered(col) do
-       ag ....
+       agente ....
     end
 
     for _,agente in shuffled(col) do
-       ag ...
+       agente ...
     end
 
     El primer dato es el indice del elemento actual, esto es necesario porque el iterador necesita como primer elemento un índice. Tanto pairs como ipairs funcionan así.
