@@ -74,7 +74,7 @@ end
 ```
   - [x] Hacer que en las llamadas a las colecciones para iterar en los agentes (por ejemplo, `pairs`) no sea necesario poner `Col.agents`, y valga con `Col`.
      *El shuffle y el ordered aceptan como entrada una familia y estos métodos se encargan de comprobar el dato de entrada y acceder al .agents de la familia si es necesario. Si el usuario usa la función pairs, él mismo deberá dar a la función como dato de entrada el .agents de la familia ya que para cambiar eso (pasar directamente la familia) tenemos que cambiar la propia función pairs de Lua.*
-  - [ ] Experimentar con un nuevo formato de escritura de `ask` (quizás `ask` desaparezca):
+  - [x] Experimentar con un nuevo formato de escritura de `ask` (quizás `ask` desaparezca):
     
 ```
     for agente in ordered(col) do
