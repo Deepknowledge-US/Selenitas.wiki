@@ -84,6 +84,19 @@ end
     for agente in shuffled(col) do
        ag ...
     end
+
+
+    -- Ya tenemos shuffled y order, pero hay que llamarlas asi:
+
+    for _,agente in ordered(col) do
+       ag ....
+    end
+
+    for _,agente in shuffled(col) do
+       ag ...
+    end
+
+    El primer dato es el indice del elemento actual, esto es necesario porque el iterador necesita como primer elemento un índice. Tanto pairs como ipairs funcionan así.
 ```
   - [ ] Controlar que las colecciones vacías no deben fallar al iterar sobre ellas.
   - [ ] Controlar que los operadores de colecciones no fallen al devolver una colección vacía.
