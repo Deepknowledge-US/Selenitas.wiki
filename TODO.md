@@ -55,9 +55,9 @@
   - [x] Todos los agentes (relacionales, estructurales, móviles) deben crearse por defecto con `visible = true`.
   - [x] Definir `one_of` para listas ... que devuelve al azar un elemento de la lista.
   - [x] ¿Existe `Kill_and_purge`?, en los ejemplos no se usa, sino que se pone una instrucción bajo la otra.
-  - [ ] Cambiar nombre de `kill_n_purge` por `kill_and_purge`.
+  - [x] Cambiar nombre de `kill_n_purge` por `kill_and_purge`.
   - [x] Añadir función de truncado/redondeo para números (ver *test_pos_head*).
-  - [ ] Cambiar `n_decimals` por `round`:
+  - [x] Cambiar `n_decimals` por `round`:
 ```
 local function round(x, n)
     n = math.pow(10, n or 0)
@@ -66,13 +66,14 @@ local function round(x, n)
     return x / n
 end
 ```
-  - [ ] Añadir `random-float(a,b)`:
+  - [x] Añadir `random-float(a,b)`:
 ```
 local function random_float(a,b)
     return a + (b-a) * math.random();
 end
 ```
-  - [ ] Hacer que en las llamadas a las colecciones para iterar en los agentes (por ejemplo, `pairs`) no sea necesario poner `Col.agents`, y valga con `Col`.
+  - [x] Hacer que en las llamadas a las colecciones para iterar en los agentes (por ejemplo, `pairs`) no sea necesario poner `Col.agents`, y valga con `Col`.
+     `El shuffle y el ordered aceptan como entrada una familia y estos métodos se encargan de comprobar el dato de entrada y acceder al .agents de la familia si es necesario. Si el usuario usa la función pairs, él mismo deberá dar a la función como dato de entrada el .agents de la familia ya que para cambiar eso (pasar directamente la familia) tenemos que cambiar la propia función pairs de Lua.`
   - [ ] Experimentar con un nuevo formato de escritura de `ask` (quizás `ask` desaparezca):
     
 ```
