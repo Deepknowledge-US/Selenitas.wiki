@@ -99,8 +99,8 @@ end
 
     El primer dato es el indice del elemento actual, esto es necesario porque el iterador necesita como primer elemento un índice. Tanto pairs como ipairs funcionan así.
 ```
-  - [ ] Controlar que las colecciones vacías no deben fallar al iterar sobre ellas.
-  - [ ] Controlar que los operadores de colecciones no fallen al devolver una colección vacía.
+  - [x] Controlar que las colecciones vacías no deben fallar al iterar sobre ellas.
+  - [x] Controlar que los operadores de colecciones no fallen al devolver una colección vacía.
   - [ ] *Nuevo*. Cambiar nombre de función global `RUN` por `STEP` (representa mejor el propósito de la función).
 
 ## Ambos
