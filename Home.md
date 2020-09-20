@@ -4,5 +4,5 @@ If you are looking for the documentation, please go this site: https://deepknowl
 
 ## Internal Todo (in spanish)
 
-- [List of changes TODO](https://deepknowledge-us.github.io/Selenitas/wiki/TODO)
-- [List of chages DONE](https://deepknowledge-us.github.io/Selenitas/wiki/TODO)
+- [List of changes TODO](https://github.com/Deepknowledge-US/Selenitas/wiki/TODO)
+- [List of chages DONE](https://github.com/Deepknowledge-US/Selenitas/wiki/DONE)
