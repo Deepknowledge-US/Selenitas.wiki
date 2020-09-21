@@ -36,7 +36,7 @@
   - [ ] Comprobar el uso de los colores... hacen algo raro, al menos, los links.
 
 ## Motor/Lenguaje de Programación
-  - [ ] *Nuevo*. Cambiar nombre de función global `RUN` por `STEP` (representa mejor el propósito de la función).
+  - [ ] *Nuevo*. Cambiar nombre de función global `RUN` por `STEP` (representa mejor el propósito de la función). **discutir en reunión**
   - [ ] La forma de inicializar los agentes con cosas como `self.visible    = obj.visible or true` funciona bien cuando no son valores booleanos, pero impide dar el valor `false` en el inicio.
   - [ ] Dejar `:add` para añadir a colecciones, y escribir `:new` para crear un elemento de una familia. La función `:new` debería devolver el agente recién creado para poder ser usado inmediatamente. La función `Create_n` debería devolver también una colección temporal con los agentes recién creados, para poder ser usados inmediatamente.
 
