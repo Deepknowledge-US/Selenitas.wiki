@@ -68,6 +68,9 @@ end
 ```
   - [x] Controlar que las colecciones vacías no deben fallar al iterar sobre ellas.
   - [x] Controlar que los operadores de colecciones no fallen al devolver una colección vacía.
+  - [x] La forma de inicializar los agentes con cosas como `self.visible    = obj.visible or true` funciona bien cuando no son valores booleanos, pero impide dar el valor `false` en el inicio.
+  - [x] Dejar `:add` para añadir a colecciones, y escribir `:new` para crear un elemento de una familia. La función `:new` debería devolver el agente recién creado para poder ser usado inmediatamente. La función `Create_n` debería devolver también una colección temporal con los agentes recién creados, para poder ser usados inmediatamente.
+__La función new ahora devuelve al agente creado. Lo del create_n lo dejo en pausa hasta asegurarnos de si lo necesitamos (ya que esto duplicaría el espacio necesario en memoria para crear una familia).__
 
 ## Ambos
   - [x] Controlar los errores en Selenitas, no puede cerrarse la aplicación si el usuario comete un error de programación.
