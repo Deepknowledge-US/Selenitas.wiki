@@ -1,6 +1,7 @@
 # Colección de cambios pendientes (siempre sobre la versión master)
 
 ## Entorno de programación
+  - [ ] Eliminar las opciones `ticks`, `xsize`, `ysize` de la configuración. No tienen sentido ni para el modelo ni para el motor gráfico.
   - [ ] Respecto a las ventanas internas de parámetros e interfaz:
     - Cambiar todo lo relacionado con parámetros internos a una librería/clase llamada 'interface'.
 
@@ -17,18 +18,8 @@
     - Añadir más tipos de widgets, y enriquecer las opciones (tooltip, etiqueta distinta a la variable, etc.)
     - Añadir botón de minimizar ventanas de parámetros
     - Añadir opción de mover ventanas de parámetros
-    - Añadir menú con nombres de ventanas de parámetros existentes (ahora hay algo parecido con una sola ventana).
 
-  - [ ] Descargar por defecto una carpeta de ejemplos y no añadirlas al compilado. Permitir que se puedan refrescar los ejemplos descargando un ZIP independiente (a nivel de Github, hacerlo sencillo). El proceso del usuario será:
-    1. Descargar Selenitas ejecutable.
-    1. Descargar carpeta de ejemplos (que más adelante podrán llevar un tutorial o lo que sea).
-    1. En Selenitas se puede configurar la carpeta raíz en que, por defecto, comenzará la búsqueda de modelos.
-  - [ ] Eliminar las opciones `ticks`, `xsize`, `ysize` de la configuración. No tienen sentido ni para el modelo ni para el motor gráfico.
   - [ ] Hacer que los recursos de los modelos (`shapes`,...) sean independientes del motor... pensar cómo.
-  - [ ] Añadir una barra de herramientas bajo el menú con:
-    - [ ] Sección de "Simulación" (como un reproductor): &#9198; (setup) , &#9199; (play/stop) , &#10144; (step), &#9203;(ticks), &#128065;(view/not view)
-    - [ ] Sección de Ficheros (aunque siga en el menú): &#128459; (New), &#128194; (Open), &#128190; (Save), &#8634; (Reload), &#128221; (edit)
-  - [ ] Añadir un menú de "Simulación" (aunque se repita en la barra de herramientas) donde esté "Run/Stop", "Reset/Setup", "Reload",... y con atajos de teclado.
   - [ ] *Nuevo*. Usar filepicker nativo (https://github.com/Alloyed/nativefiledialog/tree/master/lua)
   - [ ] Añadir "ticks" como variable global, y mostrarlo en la barra de herramientas.
   - [ ] A veces hay que pulsar 2 veces un botón para que haga algo.
