@@ -1,4 +1,4 @@
-# Colección de cambios pendientes (siempre sobre la versión master)
+# Colección de cambios pendientes (sobre la versión master)
 
 ## Entorno de programación
   - [ ] Eliminar las opciones `ticks`, `xsize`, `ysize` de la configuración. No tienen sentido ni para el modelo ni para el motor gráfico.
