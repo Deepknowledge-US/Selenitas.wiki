@@ -21,7 +21,6 @@
 
   - [ ] Hacer que los recursos de los modelos (`shapes`,...) sean independientes del motor... pensar cómo.
   - [ ] *Nuevo*. Usar filepicker nativo (https://github.com/Alloyed/nativefiledialog/tree/master/lua)
-  - [ ] Añadir "ticks" como variable global, y mostrarlo en la barra de herramientas.
   - [ ] A veces hay que pulsar 2 veces un botón para que haga algo.
   - [ ] Añadir compatibilidad para UTF8. **Reabierto** ¿Un problema de fuentes?
   - [ ] ¿Cuántos caracteres admite `label` en una línea? Flexibilizar el uso de representación en el modelo.
@@ -29,11 +28,9 @@
 
 ## Motor/Lenguaje de Programación
   - [ ] *Nuevo*. Cambiar nombre de función global `RUN` por `STEP` (representa mejor el propósito de la función). **discutir en reunión**
-  - [x] La forma de inicializar los agentes con cosas como `self.visible    = obj.visible or true` funciona bien cuando no son valores booleanos, pero impide dar el valor `false` en el inicio.
-  - [x] Dejar `:add` para añadir a colecciones, y escribir `:new` para crear un elemento de una familia. La función `:new` debería devolver el agente recién creado para poder ser usado inmediatamente. La función `Create_n` debería devolver también una colección temporal con los agentes recién creados, para poder ser usados inmediatamente.
-__La función new ahora devuelve al agente creado. Lo del create_n lo dejo en pausa hasta asegurarnos de si lo necesitamos (ya que esto duplicaría el espacio necesario en memoria para crear una familia).__
 
 ## Ambos
+  - [ ] Añadir "ticks" como variable global, y mostrarlo en la barra de herramientas.
   - [ ] Añadir instrucciones para manejar propiedades visuales desde el lenguaje: Se crea una clase nueva llamada `observer` que tiene posición (dónde mira) y zoom, y se actualizan con el ratón, o se pueden actualizar por programación.
   - [ ] Aunque no haya simulación en curso, el sistema está continuamente trabajando... no sé si es problema de cómo está programado que Löve gestione la ejecución.
   - [ ] Crear función `stop_run` que pare la ejecución del modelo. Se ejecuta desde el modelo, pero afecta al comportamiento de Löve. En general, el cambio `Config.go = false que hay actualmente no para la ejecución (parece un problema de cómo está programado el ciclo en Love). En todo caso, debería ser una instrucción propia del lenguaje, que es mucho más intuitivo de usar (y que tendrá como consecuencia que además, se modifique la condición del botón de ejecución).
