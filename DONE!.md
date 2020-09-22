@@ -1,16 +1,15 @@
 # Colección de cambios pendientes (siempre sobre la versión master)
 
 ## Entorno de programación
-  - [x] Arreglar los problemas de tamaño de la ventana gráfica global. **Reabierto**. Sigue dando problemas: hacer que la ventana de Selenitas sea modificable, maximizable, minimizable, etc... Usar funciones del OS para reconocer el tamaño máximo disponible y no pasarse. Más adelante debería mantenerse algo en el fichero de configuración sobre preferencias del usuario y de esa forma adaptarse a la última elección hecha.
+  - [x] Arreglar los problemas de tamaño de la ventana gráfica global.
   - [x] Cuando un fichero se recarga, no debería reactualizarse todo... al menos, posición y tamaño de la ventana ppal deberían mantenerse.
-  - [x] Cambiar el comportamiento de movimiento de la cámara (invertir). **Reabierto**. Ajustar la velocidad de cambio al lugar de pulsación (el punto donde se pincha es el que se desplaza exactamente). 
-  - [x] Ajustar la velocidad del zoom para que sea utilizable. Poner los valores de zoom como ajustables por configuración de la herramienta. **(Necesita aclaración)**.
-  - [x] Eliminar toda la parte de configuración de los ficheros de modelos (inicial y final), y dejar únicamente lo que sea imprescindible. Lo que se hace es cargar un modelo de configuración estándar común a todos los modelos. Un usuario avanzado puede copiar ese fichero de configuración a la carpeta del modelo y adaptarlo a sus necesidades. En ese caso, se leerá el fichero local en vez del global. **Reabierto**, sigue habiendo rastros importantes de una configuración que no tiene porqué manejar el usuario en cada modelo. Importante: Eliminar los `require` inciales comunes y el `setup/start` finales del código.
-  - [x] Usar sistema de referencia matemático habitual: **Reabierto**. Sigue sin funcionar bien.
+  - [x] Cambiar el comportamiento de movimiento de la cámara (invertir).
+  - [x] Ajustar la velocidad del zoom para que sea utilizable. Poner los valores de zoom como ajustables por configuración de la herramienta.
+  - [x] Eliminar toda la parte de configuración de los ficheros de modelos (inicial y final), y dejar únicamente lo que sea imprescindible. Lo que se hace es cargar un modelo de configuración estándar común a todos los modelos. Un usuario avanzado puede copiar ese fichero de configuración a la carpeta del modelo y adaptarlo a sus necesidades. En ese caso, se leerá el fichero local en vez del global.
+  - [x] Usar sistema de referencia matemático habitual:
     1. Eje X positivo hacia la derecha.
     1. Eje Y positivo hacia arriba.
     1. Rotación en radianes: `(cos 0, sin 0) = (1,0)`, `(cos π/2, sin π/2) = (0,1)`, `(cos π, sin π) = (-1,0)`, ...
-  - [x] Puedes cambiar un fichero mientras tienes abierto Selenitas, pero si lo cierras y vuelves a abrirlo, te ha machacado los cambios (por ejemplo, si cometes un error y Selenitas se cierra). **(Arreglo automático cuando se haga cambio en carga de ejemplos)**.
   - [x] Cambiar "Time between steps" por "\Delta T" (y pensar si se hace más pequeño).
   - [x] Adaptar todo para que el background sea blanco (o al menos un color mucho más claro). Hay que hacer pruebas, pero tiene más sentido para poder hacer simulaciones que después se puedan imprimir fotogramas. **Se puede configurar, evaluar cambiar color por defecto**.
   - [x] Añadir compatibilidad para UTF8.
