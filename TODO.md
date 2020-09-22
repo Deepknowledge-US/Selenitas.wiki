@@ -40,7 +40,7 @@
   - [ ] *Nuevo*. Cambiar nombre de función global `RUN` por `STEP` (representa mejor el propósito de la función). **discutir en reunión**
   - [x] La forma de inicializar los agentes con cosas como `self.visible    = obj.visible or true` funciona bien cuando no son valores booleanos, pero impide dar el valor `false` en el inicio.
   - [x] Dejar `:add` para añadir a colecciones, y escribir `:new` para crear un elemento de una familia. La función `:new` debería devolver el agente recién creado para poder ser usado inmediatamente. La función `Create_n` debería devolver también una colección temporal con los agentes recién creados, para poder ser usados inmediatamente.
-__La función new ahora devuelve al agente creado. Lo del create_n lo dejo en pausa hasta asegurarnos de si lo necesitamos (ya que esto duplicaría el consumo actual de memoria).__
+__La función new ahora devuelve al agente creado. Lo del create_n lo dejo en pausa hasta asegurarnos de si lo necesitamos (ya que esto duplicaría el espacio necesario en memoria para crear una familia).__
 
 ## Ambos
   - [ ] Añadir instrucciones para manejar propiedades visuales desde el lenguaje: Se crea una clase nueva llamada `observer` que tiene posición (dónde mira) y zoom, y se actualizan con el ratón, o se pueden actualizar por programación.
