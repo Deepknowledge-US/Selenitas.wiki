@@ -27,7 +27,7 @@
   - [ ] Comprobar el uso de los colores... hacen algo raro, al menos, los links.
 
 ## Motor/Lenguaje de Programación
-  - [ ] *Nuevo*. Cambiar nombre de función global `RUN` por `STEP` (representa mejor el propósito de la función).
+  - [x] *Nuevo*. Cambiar nombre de función global `RUN` por `STEP` (representa mejor el propósito de la función).
 
 ## Ambos
   - [ ] Añadir "ticks" como variable global, y mostrarlo en la barra de herramientas.
