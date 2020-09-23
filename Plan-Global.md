@@ -16,6 +16,6 @@ Selenitas es un motor de simulación multiagente basado en Lua que está compues
    1. **Corporea**: Es el módulo encargado de la representación gráfica del modelo en un instante cualquier.
    2. **ReactSel**: Es el módulo de programación reactiva (actualmente se usa Löve como motor reactivo) que permite interactuar con el modelo y se encarga de llevar a cabo los procesos de simulación y experimentación.
    3. **InterSel**: Se encarga de gestionar la visualización de las interfaces específicas que el modelador ha creado para cada modelo de la plataforma.
-   4. **SelePlot**: Encargado de la generación de plots y representaciones visuales que se pueden usar en las simulaciones de los modelos.
+   4. **SelePlot**: Encargado de la generación de plots y representaciones visuales que se pueden usar en las simulaciones de los modelos. Pensar en la opción de diseñar un comunicador con GNUPlot para esta labor.
    
    Siguiendo el formato habitual MVC (Modelo Vista Controlador), entre ambos motores hay una serie de módulos que permiten comunicarse adecuadamente (a modo de controlador).
