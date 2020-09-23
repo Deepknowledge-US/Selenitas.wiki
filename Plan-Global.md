@@ -2,7 +2,7 @@ Selenitas es un motor de simulación multiagente basado en Lua que está compues
 
 1. **Motor Ejecución**: contiene las herramientas necesarias para la definición y ejecución de modelos de simulación en la plataforma. Se debe tener en cuenta que Lua es el  verdadero motor de programación y ejecución de la plataforma. El motor propio de Selenitas está formado a su vez por:
    
-   1. **Selenium**: Basado en Lua por medio de extensiones del lenguaje que facilitan la definición de modelos de simulación multiagente. Si intención es ser lo más cercano posible a Lua estándar para que pueda ser ejecutado por cualquiera de sus versiones (incluido LuaJit). Incluye también instrucciones para la definición de la interfaz de uso.
+   1. **Selelang**: Basado en Lua por medio de extensiones del lenguaje que facilitan la definición de modelos de simulación multiagente. Si intención es ser lo más cercano posible a Lua estándar para que pueda ser ejecutado por cualquiera de sus versiones (incluido LuaJit). Incluye también instrucciones para la definición de la interfaz de uso.
    2. **SelSel**: Contiene implementaciones experimentales para ejecución paralela de algunas instrucciones del lenguaje. En la actualidad se exploran dos líneas de paralelismo: basadas en multihilo para sacar potencia a los procesadores multinúcleo de última generación, y basadas en GPU para aprovechar la potencia que proporcionan las tarjetas GPGPU.
    3. **ExperiSel**: Módulo encargado de la definición y ejecución de experimentos masivos sobre medio de modelos de Selenitas.
    4. **Debug**: Herramientas de representación no gráfica de los estados y ejecuciones de modelos y experimentos.
