@@ -30,7 +30,7 @@
   - [x] *Nuevo*. Cambiar nombre de función global `RUN` por `STEP` (representa mejor el propósito de la función).
 
 ## Ambos
-  - [ ] ~~Añadir "ticks" como variable global, y mostrarlo en la barra de herramientas.~~
+  - [ ] ~~Añadir "ticks" como variable global, y mostrarlo en la barra de herramientas.~~ Se ha creado una clase Simulation que contendrá ciertos parámetros de la simulación. Uno de ellos es 'time' que sustituye la variable global 'ticks'.
   - [ ] Añadir instrucciones para manejar propiedades visuales desde el lenguaje: Se crea una clase nueva llamada `observer` que tiene posición (dónde mira) y zoom, y se actualizan con el ratón, o se pueden actualizar por programación.
   - [ ] Aunque no haya simulación en curso, el sistema está continuamente trabajando... no sé si es problema de cómo está programado que Löve gestione la ejecución.
   - [ ] Crear función `stop_run` que pare la ejecución del modelo. Se ejecuta desde el modelo, pero afecta al comportamiento de Löve. En general, el cambio `Config.go = false que hay actualmente no para la ejecución (parece un problema de cómo está programado el ciclo en Love). En todo caso, debería ser una instrucción propia del lenguaje, que es mucho más intuitivo de usar (y que tendrá como consecuencia que además, se modifique la condición del botón de ejecución).
