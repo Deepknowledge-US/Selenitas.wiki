@@ -42,7 +42,10 @@
   - [ ] Añadir ejemplos de agentes estructurales: grid, grid-toro, grafo, etc...
 
 ## Simulación acelerada
-- [ ] Acelerar partes del motor desde Lua para CPUs multinúcleo
-- [ ] Seleccionar una tecnología para computación paralela con GPUs que sirva para AMD y NVIDIA: HIP, SYCL, OpenCL, Vulkan+VUDA+OpenCL...
-- [ ] Acelerar la operación de diffuse con CPUs multinúcleo y con GPUs
+- [ ] Acelerar partes del motor desde Lua para CPUs multinúcleo (ver cómo hacer paralelismo básico desde Lua)
+- [X] Seleccionar una tecnología para computación paralela con GPUs que sirva para AMD y NVIDIA: HIP, SYCL, OpenCL, Vulkan+VUDA+OpenCL... (empezamos con AMD HIP)
+- [ ] Acelerar la operación de diffuse con CPUs multinúcleo (openMP) y con GPUs con llamadas desde C++
+- [ ] Acelerar la operación de diffuse con GPUs (HIP) con llamadas desde C++
 - [ ] Hacer una selección de funciones "acelerables" en GPUs que pueda ser suficiente para la mayoría de modelos.
+- [ ] Estudiar la defuncionalización para implementar funciones llamables desde la GPU (una aproximación para poder ejecutar funciones en la GPU), como ya se hace en Futhark: http://www.cse.chalmers.se/~myreen/tfp2018/slides/Anders_Kiel_Hovgaard.pdf
+- [ ] Añadir ejemplos paralelizados.
