@@ -30,7 +30,7 @@
   - [x] *Nuevo*. Cambiar nombre de función global `RUN` por `STEP` (representa mejor el propósito de la función).
 
 ## Ambos
-  - [ ] Añadir "ticks" como variable global, y mostrarlo en la barra de herramientas.
+  ~~- [ ] Añadir "ticks" como variable global, y mostrarlo en la barra de herramientas.
   - [ ] Añadir instrucciones para manejar propiedades visuales desde el lenguaje: Se crea una clase nueva llamada `observer` que tiene posición (dónde mira) y zoom, y se actualizan con el ratón, o se pueden actualizar por programación.
   - [ ] Aunque no haya simulación en curso, el sistema está continuamente trabajando... no sé si es problema de cómo está programado que Löve gestione la ejecución.
   - [ ] Crear función `stop_run` que pare la ejecución del modelo. Se ejecuta desde el modelo, pero afecta al comportamiento de Löve. En general, el cambio `Config.go = false que hay actualmente no para la ejecución (parece un problema de cómo está programado el ciclo en Love). En todo caso, debería ser una instrucción propia del lenguaje, que es mucho más intuitivo de usar (y que tendrá como consecuencia que además, se modifique la condición del botón de ejecución).
@@ -38,7 +38,7 @@
     - `stop_simulation` que para la ejecución (ha de modificar el botón de la barra de herramientas). __¿Esto no sería lo mismo que el stop_run del apartado anterior?__ Sí, en el anterior se habla del problema que se encuentra, pero la solución pasa por quitar lo de config, y se amplía con los comandos de este apartado. Cuando se confirme que la clase config ha desaparecido, se elimina el punto anterior y solo quedaría este.
     - `run_simulation` que comience la simulación (ha de modificar el botón de la barra de herramientas).
     - `step_simulation` que ejecuta un solo paso de simulación.
-    - `setup_simulation` o `reset_simulation` que borra todo y reinicia el modelo según la función SETUP. 
+    - `setup_simulation` o `reset_simulation` que borra todo y reinicia el modelo según la función SETUP. ~~
   - [ ] Añadir ejemplos de agentes estructurales: grid, grid-toro, grafo, etc...
 
 ## Simulación acelerada
