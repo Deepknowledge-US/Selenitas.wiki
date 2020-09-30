@@ -44,9 +44,9 @@
 ## Simulación acelerada
 - [ ] Acelerar partes del motor desde Lua para CPUs multinúcleo (ver cómo hacer paralelismo básico desde Lua)
 - [X] Seleccionar una tecnología para computación paralela con GPUs que sirva para AMD y NVIDIA: HIP, SYCL, OpenCL, Vulkan+VUDA+OpenCL... (empezamos con AMD HIP)
-    - Permite compilar código CUDA a HIP, así que podemos desarrollar todo en CUDA
-    - Trae portes de librerías de alto nivel de CUDA, como cuRAND, Thrust o CUB, lo cual permitirá hacer código en esas librerías y hacer un porte "sencillo" a AMD: https://rocmdocs.amd.com/en/latest/ROCm_Libraries/ROCm_Libraries.html
-    - Problema: la compilación de la plataforma parece dura.
+  - Permite compilar código CUDA a HIP, así que podemos desarrollar todo en CUDA
+  - Trae portes de librerías de alto nivel de CUDA, como cuRAND, Thrust o CUB, lo cual permitirá hacer código en esas librerías y hacer un porte "sencillo" a AMD: https://rocmdocs.amd.com/en/latest/ROCm_Libraries/ROCm_Libraries.html
+  - Problema: la compilación de la plataforma parece dura.
 - [ ] Ver cómo usar tablas de Lua desde C sin usar stack (es decir, obtener acceso directo a puntero). Se puede ver cómo se hace en terracuda: https://github.com/willcrichton/terracuda/blob/master/cudalib.t (tiene pinta que no lo hacen así, si no que mantienen una estructura de C y la usan desde Lua).
 - [ ] Crear un wrapper de tabla de Lua pero que esté implementada en C. Matamos dos pájaros de un tiro: nos saltamos la restricción de memoria de LuaJIT, y podemos tener una estructura optimizada en C mientras se accede desde Lua (para GPU conviene un struct de arrays en vez de un array de structs).
   - [ ] Ver cómo crear estructuras en C y usarlas desde Lua
