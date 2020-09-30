@@ -75,3 +75,8 @@ __La función 'new' ahora devuelve al agente creado. También el 'create_n' devu
   - [x] Controlar los errores en Selenitas, no puede cerrarse la aplicación si el usuario comete un error de programación.
 
 ## Simulación acelerada
+
+- [X] Seleccionar una tecnología para computación paralela con GPUs que sirva para AMD y NVIDIA: HIP, SYCL, OpenCL, Vulkan+VUDA+OpenCL... (empezamos con AMD HIP)
+  - Permite compilar código CUDA a HIP, así que podemos desarrollar todo en CUDA
+  - Trae portes de librerías de alto nivel de CUDA, como cuRAND, Thrust o CUB, lo cual permitirá hacer código en esas librerías y hacer un porte "sencillo" a AMD: https://rocmdocs.amd.com/en/latest/ROCm_Libraries/ROCm_Libraries.html
+  - Problema: la compilación de la plataforma parece dura.
