@@ -1,6 +1,12 @@
 # Colección de cambios pendientes (sobre la versión master)
 
 ## Entorno de programación
+  - [ ] Arreglar los problemas del sistema coordenado: 
+    - Los agentes de tamaño 1, no ocupan 1 unidad
+    - Cuando avanzan 1 unidad, no se han desplazado 1 unidad del mundo
+    - La separación del grid es de 4 unidades... algo más que raro
+    - El grid no se adapta al zoom
+    - He cambiado el color de los ejes
   - [ ] Respecto a las ventanas internas de parámetros e interfaz:
     - Cambiar todo lo relacionado con parámetros internos a una librería/clase llamada 'interface'.
 
