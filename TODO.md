@@ -7,8 +7,8 @@
     - Hacer que el color de los ejes (lo he atenuado respecto a como estaba) se tome de una tabla de valores predeterminados que se pueda modificar. En este caso, son 3 valores: Eje X=0, Eje Y=0, y Eje Normal. En todos ellos debe estar atenuado, porque lo principal es que se vea la simulación.
 
   - [ ] *Nuevo*. Usar filepicker nativo (https://github.com/Alloyed/nativefiledialog/tree/master/lua)
-  - [ ] Hacer que los recursos de los modelos (`shapes`,...) sean independientes del motor. 
-  - [ ] Comprobar el uso de los colores... hacen algo raro, al menos, los links.
+  - [ ] Hacer que los recursos de los modelos (`shapes`,...) sean independientes del motor. Las añade a la carpeta del modelo (o dentro de ella en una subcarpeta) y las referencia como un fichero (el path relativo) en la variable `shape`. El motor gráfico debe cachear todas las imágenes referenciadas y entonces trabajar con cada una de ellas para el agente correspondiente.
+  - [ ] *No sé si está resuelto*. Comprobar el uso de los colores... hacen algo raro, al menos, los links.
   - [ ] Documentar el código de la parte visual.
 
 ## Enrique
