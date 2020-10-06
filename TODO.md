@@ -18,6 +18,8 @@
 
 ## Fernando
   - [ ] Añadir ejemplos de agentes estructurales: grid, grid-toro, grafo, etc...
+  - [ ] **Prioritatio**: Preparar ejemplos.
+  - [ ] **Prioritatio**: Preparar tutorial/diccionario de funciones con ejemplos.
 
 ## Otros
   - [ ] ¿Cuántos caracteres admite `label` en una línea? Flexibilizar el uso de representación en el modelo.
