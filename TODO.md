@@ -15,7 +15,7 @@
 ## Enrique
   - [ ] **Prioritario**: Añadir número total de cada tipo de agente en el status_bar. También añadir el zoom actual (valor de 10^k).
   - [ ] **Prioritario**: Crear lista de instrucciones actuales que puede usar el modelador (a partir de ella yo generaré un pequeño diccionario de uso y ejemplos)
-  - [ ] Clase Interfaz: Añadir clase ventana (nombre, posición, tamaño,...) y añadir funciones para crear los widgets dentro. Valorar muy en serio la propuesta de MA de ofrecer una primera ventana por defecto, todo depende de lo complicado que pueda resultar crear una (aunque si su construcción es una sola declaración, no sé si ganamos mucho).
+  - [ ] Clase Interface: Añadir clase ventana (nombre, posición, tamaño,...) y añadir funciones para crear los widgets dentro. Valorar muy en serio la propuesta de MA de ofrecer una primera ventana por defecto, todo depende de lo complicado que pueda resultar crear una (aunque si su construcción es una sola declaración, no sé si ganamos mucho). Añadir detalles cuando pase a ser prioritario.
 
 ## Fernando
   - [ ] Añadir ejemplos de agentes estructurales: grid, grid-toro, grafo, etc...
