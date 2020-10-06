@@ -5,6 +5,7 @@
     - Los agentes de tamaño 1, no ocupan 1 unidad. Se debe corresponder de manera uniforme el shape con el tamaño que se representa en el mundo. Habíamos hablado de fijar a 128x128px el tamaño estándar de un shape, y si scale=1 entonces esa forma ha de ocupar exactamente un cuadrado de 1x1 unidades del mundo (independientemente del zoom realizado). Eso se lo diremos al usuario, de forma que si la imagen que adjunta ocupa, por ejemplo, 64x64, entonces a scale = 1 ocupará la cuarta parte de la superficie (la mitad en cada dirección), y si añade una imagen de 256x256, entonces ocupara 4 unidades (2 en cada dirección).
     - Actualmente, la separación del grid es de 4 unidades... algo más que raro. Las líneas del grid deben estar separadas entre sí una distancia de 10^k unidades. Dependiendo del zoom, se mostrarán a una escala u otra. Habrá que comprobar qué densidad es la adecuada para cambiar de escala en el grid. 
     - Hacer que el color de los ejes (lo he atenuado respecto a como estaba) se tome de una tabla de valores predeterminados que se pueda modificar. En este caso, son 3 valores: Eje X=0, Eje Y=0, y Eje Normal. En todos ellos debe estar atenuado, porque lo principal es que se vea la simulación.
+    - Añadir coordenadas del ratón en el mundo junto a él (así se usa de referencia para saber qué zona se está viendo). Quizás, visible mientras está pulsado el botón del ratón.
 
   - [ ] *Nuevo*. Usar filepicker nativo (https://github.com/Alloyed/nativefiledialog/tree/master/lua)
   - [ ] Hacer que los recursos de los modelos (`shapes`,...) sean independientes del motor. Las añade a la carpeta del modelo (o dentro de ella en una subcarpeta) y las referencia como un fichero (el path relativo) en la variable `shape`. El motor gráfico debe cachear todas las imágenes referenciadas y entonces trabajar con cada una de ellas para el agente correspondiente.
@@ -12,9 +13,9 @@
   - [ ] Documentar el código de la parte visual.
 
 ## Enrique
-  - [ ] **Prioritario**: Añadir número total de cada tipo de agente en el status_bar
+  - [ ] **Prioritario**: Añadir número total de cada tipo de agente en el status_bar. También añadir el zoom actual (valor de 10^k).
   - [ ] **Prioritario**: Crear lista de instrucciones actuales que puede usar el modelador (a partir de ella yo generaré un pequeño diccionario de uso y ejemplos)
-  - [ ] Clase Interfaz: Añadir clase ventana (nombre, posición, tamaño,...) y añadir funciones para crear los widgets dentro.
+  - [ ] Clase Interfaz: Añadir clase ventana (nombre, posición, tamaño,...) y añadir funciones para crear los widgets dentro. Valorar muy en serio la propuesta de MA de ofrecer una primera ventana por defecto, todo depende de lo complicado que pueda resultar crear una (aunque si su construcción es una sola declaración, no sé si ganamos mucho).
 
 ## Fernando
   - [ ] Añadir ejemplos de agentes estructurales: grid, grid-toro, grafo, etc...
@@ -24,7 +25,7 @@
   - [ ] Añadir compatibilidad para UTF8. **Reabierto** ¿Un problema de fuentes?
 
 
-## Simulación acelerada
+## Simulación acelerada: Antonio y MA
 - [ ] Acelerar partes del motor desde Lua para CPUs multinúcleo (ver cómo hacer paralelismo básico desde Lua)
 - [X] Seleccionar una tecnología para computación paralela con GPUs que sirva para AMD y NVIDIA: HIP, SYCL, OpenCL, Vulkan+VUDA+OpenCL... (empezamos con AMD HIP)
   - Permite compilar código CUDA a HIP, así que podemos desarrollar todo en CUDA
