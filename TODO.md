@@ -12,8 +12,8 @@
   - [ ] Documentar el código de la parte visual.
 
 ## Enrique
-  - [ ] **Prioritario**: Añadir número total de cada tipo de agente en el status_bar. También añadir el zoom actual (valor de 10^k) y las coordenadas del observador (centro de la pantalla, en sustitución de las coordenadas del ratón).
-  - [ ] **Prioritario**: Crear lista de instrucciones actuales que puede usar el modelador (a partir de ella yo generaré un pequeño diccionario de uso y ejemplos)
+  - [x] **Prioritario**: Añadir número total de cada tipo de agente en el status_bar. También añadir el zoom actual (valor de 10^k) y las coordenadas del observador (centro de la pantalla, en sustitución de las coordenadas del ratón). __Actualmente muestra el valor de zoom en un intervalo (0, +inf), hay que adaptarlo para que a partir de dicho valor muestre el tamaño del lado usado para las "celdas" del grid__
+  - [x] **Prioritario**: Crear lista de instrucciones actuales que puede usar el modelador (a partir de ella yo generaré un pequeño diccionario de uso y ejemplos)
   - [ ] Clase Interface: Añadir clase ventana (nombre, posición, tamaño,...) y añadir funciones para crear los widgets dentro. Valorar muy en serio la propuesta de MA de ofrecer una primera ventana por defecto, todo depende de lo complicado que pueda resultar crear una (aunque si su construcción es una sola declaración, no sé si ganamos mucho). Añadir detalles cuando pase a ser prioritario.
 
 ## Fernando
