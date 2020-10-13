@@ -1,7 +1,7 @@
 # Colección de cambios pendientes (sobre la versión master)
 
 ## Antonio
-  - [ ] **Prioritario**: Ajustar el sistema de coordenadas: 
+  - [x] **Prioritario**: Ajustar el sistema de coordenadas: 
     - Los agentes de tamaño 1, no ocupan 1 unidad. Se debe corresponder de manera uniforme el shape con el tamaño que se representa en el mundo. Habíamos hablado de fijar a 128x128px el tamaño estándar de un shape, y si scale=1 entonces esa forma ha de ocupar exactamente un cuadrado de 1x1 unidades del mundo (independientemente del zoom realizado). Eso se lo diremos al usuario, de forma que si la imagen que adjunta ocupa, por ejemplo, 64x64, entonces a scale = 1 ocupará la cuarta parte de la superficie (la mitad en cada dirección), y si añade una imagen de 256x256, entonces ocupara 4 unidades (2 en cada dirección).
     - Actualmente, la separación del grid es de 4 unidades... algo más que raro. Las líneas del grid deben estar separadas entre sí una distancia de 10^k unidades. Dependiendo del zoom, se mostrarán a una escala u otra. Habrá que comprobar qué densidad es la adecuada para cambiar de escala en el grid. 
     - Hacer que el color de los ejes (lo he atenuado respecto a como estaba) se tome de una tabla de valores predeterminados que se pueda modificar. En este caso, son 3 valores: Eje X=0, Eje Y=0, y Eje Normal. En todos ellos debe estar atenuado, porque lo principal es que se vea la simulación.
@@ -14,7 +14,7 @@
 ## Enrique
   - [x] **Prioritario**: Añadir número total de cada tipo de agente en el status_bar. También añadir el zoom actual (valor de 10^k) y las coordenadas del observador (centro de la pantalla, en sustitución de las coordenadas del ratón). __Actualmente muestra el valor de zoom en un intervalo (0, +inf), hay que adaptarlo para que a partir de dicho valor muestre el tamaño del lado usado para las "celdas" del grid__
   - [x] **Prioritario**: Crear lista de instrucciones actuales que puede usar el modelador (a partir de ella yo generaré un pequeño diccionario de uso y ejemplos)
-  - [ ] Clase Interface: Añadir clase ventana (nombre, posición, tamaño,...) y añadir funciones para crear los widgets dentro. Valorar muy en serio la propuesta de MA de ofrecer una primera ventana por defecto, todo depende de lo complicado que pueda resultar crear una (aunque si su construcción es una sola declaración, no sé si ganamos mucho). Añadir detalles cuando pase a ser prioritario.
+  - [x] Clase Interface: Añadir clase ventana (nombre, posición, tamaño,...) y añadir funciones para crear los widgets dentro. Valorar muy en serio la propuesta de MA de ofrecer una primera ventana por defecto, todo depende de lo complicado que pueda resultar crear una (aunque si su construcción es una sola declaración, no sé si ganamos mucho). Añadir detalles cuando pase a ser prioritario.
 
 ## Fernando
   - [ ] Añadir ejemplos de agentes estructurales: grid, grid-toro, grafo, etc...
